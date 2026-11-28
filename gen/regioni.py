@@ -48,6 +48,13 @@ def pagina(rs):
         import yaml
         voci = [(os.path.basename(f)[:-3], yaml.safe_load(open(f).read().split('---')[1])['breve']) for f in figlie]
         corpo += [f'## Per tipo di terreno {i}', '\n'.join(f'- [{b}](/guide/{sl})' for sl, b in voci)]
+    try:
+        from vam import D as VAMD, REG as VAMREG, nomep, slug as vslug
+        prov = sorted((nomep(sg, pp), pp['anno']) for sg, pp in VAMD.items() if VAMREG.get(sg) == rs)
+        if prov:
+            corpo += [f'## Valori agricoli medi per provincia {i}', 'Le tabelle dell’Agenzia delle Entrate, regione agraria per regione agraria:\n\n' + '\n'.join(f'- [{n} ({a})](/valori-agricoli-medi/{vslug(n)})' for n, a in prov)]
+    except Exception as e:
+        print('vam', e)
     corpo += [v('## Prima di mettere in vendita', '## Cosa preparare', '## I passaggi della vendita'),
               v(f'Le regole sono nazionali anche {i}: certificato di destinazione urbanistica del Comune, [prelazione agraria](/guide/prelazione-agraria) di affittuario o confinante coltivatore, imposta di registro a carico di chi compra.',
                 f'Le leggi sulla vendita valgono in tutta Italia, {n} compresa: servono il [certificato di destinazione urbanistica](/guide/certificato-di-destinazione-urbanistica) e la verifica della [prelazione agraria](/guide/prelazione-agraria).',

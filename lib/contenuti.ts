@@ -98,7 +98,7 @@ function leggi(tipo: Tipo, file: string): Contenuto {
     fonti: Array.isArray(m.fonti) ? m.fonti : [],
     html,
     indice,
-    url: tipo === 'pagina' && slug === 'home' ? '/' : tipo === 'foglia' ? `/attivita/${m.madre}/${slug}` : `${base(tipo)}/${slug}`,
+    url: tipo === 'pagina' && slug === 'home' ? '/' : tipo === 'foglia' ? `/${SITO_CONFIG.luoghi.base}/${m.madre}/${slug}` : `${base(tipo)}/${slug}`,
   }
 }
 
@@ -146,7 +146,7 @@ export function jsonLd(c: Contenuto) {
   const url = URL_SITO + c.url
   const org = { '@id': URL_SITO + '/#org' }
   const sezione =
-    c.tipo === 'guida' ? ['Guide', '/guide'] : c.tipo === 'attivita' ? ['Attività', '/attivita'] : c.tipo === 'pratica' ? ['Pratiche tecniche', '/pratiche'] : c.tipo === 'regione' ? ['Regioni', '/regioni'] : c.tipo === 'foglia' ? ['Attività', '/attivita'] : c.tipo === 'luogo' ? [SITO_CONFIG.luoghi.titoloElenco, `/${SITO_CONFIG.luoghi.base}`] : ['Approfondimenti', '/blog']
+    c.tipo === 'guida' ? ['Guide', '/guide'] : c.tipo === 'attivita' ? ['Attività', '/attivita'] : c.tipo === 'pratica' ? ['Pratiche tecniche', '/pratiche'] : c.tipo === 'regione' ? ['Regioni', '/regioni'] : c.tipo === 'foglia' ? [SITO_CONFIG.luoghi.titoloElenco, `/${SITO_CONFIG.luoghi.base}`] : c.tipo === 'luogo' ? [SITO_CONFIG.luoghi.titoloElenco, `/${SITO_CONFIG.luoghi.base}`] : ['Approfondimenti', '/blog']
   const grafo: object[] = [
     c.tipo === 'luogo'
       ? {

@@ -129,13 +129,13 @@ function figlieAttivita(c: Contenuto) {
   return `<section class="w blocco-citta"><h2>Approfondisci: ${esc(nomeBreve(c).toLowerCase())}</h2>${parte('Le domande più frequenti', dom)}${parte('Le regole regione per regione', reg)}${parte('Città per città', cit)}</section>`
 }
 function navFoglia(c: Contenuto) {
-  const m = c.madre ? trova('attivita', c.madre) : undefined
+  const m = c.madre ? trova('attivita', c.madre) ?? trova('luogo', c.madre) : undefined
   const sorelle = c.madre ? foglie(c.madre) : []
   const dom = sorelle.filter((x) => DOMANDE.includes(x.slug))
   const reg = sorelle.filter((x) => x.regione).sort((a, b) => etichettaFoglia(a).localeCompare(etichettaFoglia(b), 'it'))
   const cit = sorelle.filter((x) => x.citta?.length).sort((a, b) => etichettaFoglia(a).localeCompare(etichettaFoglia(b), 'it'))
   const lista = (v: Contenuto[]) => `<ol>${v.map((g) => `<li><a href="${g.url}"${g.url === c.url ? ' aria-current="page"' : ''}>${esc(etichettaFoglia(g))}</a></li>`).join('')}</ol>`
-  return `<nav class="nav-guide" aria-label="Pagine collegate">${m ? `<p class="nav-guide-titolo"><a href="${m.url}">${esc(nomeBreve(m))}</a></p>` : ''}${dom.length ? lista(dom) : ''}${reg.length ? `<p class="nav-guide-titolo" style="margin-top:18px">Regione per regione</p>${lista(reg)}` : ''}${cit.length ? `<p class="nav-guide-titolo" style="margin-top:18px">Città per città</p>${lista(cit)}` : ''}<a class="nav-guide-tutte" href="/attivita">Tutte le attività</a></nav>`
+  return `<nav class="nav-guide" aria-label="Pagine collegate">${m ? `<p class="nav-guide-titolo"><a href="${m.url}">${esc(nomeBreve(m))}</a></p>` : ''}${dom.length ? lista(dom) : ''}${reg.length ? `<p class="nav-guide-titolo" style="margin-top:18px">Regione per regione</p>${lista(reg)}` : ''}${cit.length ? `<p class="nav-guide-titolo" style="margin-top:18px">Città per città</p>${lista(cit)}` : ''}${!dom.length && !reg.length && !cit.length ? lista(sorelle) : ''}<a class="nav-guide-tutte" href="/${C.luoghi.base}">Tutte le province</a></nav>`
 }
 function navRegioni(c: Contenuto) {
   return `<nav class="nav-guide" aria-label="Regioni"><p class="nav-guide-titolo">Regioni</p><ol>${tutti('regione')
@@ -166,7 +166,7 @@ export function paginaContenuto(c: Contenuto) {
       : c.tipo === 'regione'
       ? `<a href="/regioni">Regioni</a>`
       : c.tipo === 'foglia'
-      ? `<a href="/attivita">Attività</a>${c.madre && trova('attivita', c.madre) ? `<span>/</span><a href="${trova('attivita', c.madre)!.url}">${esc(nomeBreve(trova('attivita', c.madre)!))}</a>` : ''}`
+      ? `<a href="/${C.luoghi.base}">${esc(C.luoghi.titoloElenco)}</a>${c.madre && trova('luogo', c.madre) ? `<span>/</span><a href="${trova('luogo', c.madre)!.url}">${esc(trova('luogo', c.madre)!.luogo ?? '')}</a>` : ''}`
       : `<a href="${c.tipo === 'guida' ? '/guide' : '/blog'}">${c.tipo === 'guida' ? 'Guide' : esc(C.temi[c.tema]?.nome ?? 'Approfondimenti')}</a>`
   const eyb = `<nav class="percorso" aria-label="Percorso"><a href="/">Home</a><span>/</span>${sezione}</nav>`
   return `${ld(jsonLd(c))}

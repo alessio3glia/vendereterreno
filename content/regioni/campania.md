@@ -42,6 +42,13 @@ Dati: CREA, Rapporto 2024 sul mercato fondiario.
 
 Per Campania il rapporto 2024 del CREA non riporta quotazioni per singola coltura: il riferimento resta la media per zona altimetrica qui sopra, insieme ai valori agricoli medi della provincia pubblicati dall’Agenzia delle Entrate.
 
+## Valori agricoli medi per provincia in Campania
+
+Le tabelle dell’Agenzia delle Entrate, regione agraria per regione agraria:
+
+- [Benevento (2019)](/valori-agricoli-medi/benevento)
+- [Napoli (2019)](/valori-agricoli-medi/napoli)
+
 ## Prima di mettere in vendita
 
 Che il terreno sia in Campania o altrove, i passaggi sono gli stessi: [documenti](/guide/documenti-per-vendere-un-terreno), [prelazione](/guide/prelazione-agraria), preliminare e rogito.

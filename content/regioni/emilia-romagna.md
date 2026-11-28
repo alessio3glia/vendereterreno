@@ -62,6 +62,20 @@ Il CREA ha raccolto per il 2024 queste quotazioni, in euro per ettaro:
 - [Seminativi in Emilia-Romagna](/guide/vendere-seminativo-emilia-romagna)
 - [Vigneti in Emilia-Romagna](/guide/vendere-vigneto-emilia-romagna)
 
+## Valori agricoli medi per provincia in Emilia-Romagna
+
+Le tabelle dell’Agenzia delle Entrate, regione agraria per regione agraria:
+
+- [Bologna (2023)](/valori-agricoli-medi/bologna)
+- [Ferrara (2023)](/valori-agricoli-medi/ferrara)
+- [Forlì-Cesena (2023)](/valori-agricoli-medi/forli-cesena)
+- [Modena (2023)](/valori-agricoli-medi/modena)
+- [Parma (2023)](/valori-agricoli-medi/parma)
+- [Piacenza (2023)](/valori-agricoli-medi/piacenza)
+- [Ravenna (2023)](/valori-agricoli-medi/ravenna)
+- [Reggio Emilia (2023)](/valori-agricoli-medi/reggio-emilia)
+- [Rimini (2021)](/valori-agricoli-medi/rimini)
+
 ## Cosa preparare
 
 Le regole sono nazionali anche in Emilia-Romagna: certificato di destinazione urbanistica del Comune, [prelazione agraria](/guide/prelazione-agraria) di affittuario o confinante coltivatore, imposta di registro a carico di chi compra.

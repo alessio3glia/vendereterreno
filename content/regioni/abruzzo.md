@@ -57,6 +57,14 @@ Le quotazioni riportate dal CREA per il 2024, raccolte da operatori e testimoni 
 
 - [Vigneti in Abruzzo](/guide/vendere-vigneto-abruzzo)
 
+## Valori agricoli medi per provincia in Abruzzo
+
+Le tabelle dell’Agenzia delle Entrate, regione agraria per regione agraria:
+
+- [Chieti (2022)](/valori-agricoli-medi/chieti)
+- [L’Aquila (2012)](/valori-agricoli-medi/l-aquila)
+- [Pescara (2019)](/valori-agricoli-medi/pescara)
+
 ## Prima di mettere in vendita
 
 Le regole sono nazionali anche in Abruzzo: certificato di destinazione urbanistica del Comune, [prelazione agraria](/guide/prelazione-agraria) di affittuario o confinante coltivatore, imposta di registro a carico di chi compra.

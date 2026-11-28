@@ -56,6 +56,12 @@ Il CREA ha raccolto per il 2024 queste quotazioni, in euro per ettaro:
 | Calabria | seminativi irrigui | media 10.700 (7.000 Reggio Calabria, 12.500 Crotone) |
 | Calabria | rendita di un impianto fotovoltaico a terra | 2.000–4.000 l’anno |
 
+## Valori agricoli medi per provincia in Calabria
+
+Le tabelle dell’Agenzia delle Entrate, regione agraria per regione agraria:
+
+- [Reggio Calabria (2021)](/valori-agricoli-medi/reggio-calabria)
+
 ## I passaggi della vendita
 
 Che il terreno sia in Calabria o altrove, i passaggi sono gli stessi: [documenti](/guide/documenti-per-vendere-un-terreno), [prelazione](/guide/prelazione-agraria), preliminare e rogito.

@@ -72,6 +72,19 @@ Il CREA ha raccolto per il 2024 queste quotazioni, in euro per ettaro:
 - [Seminativi in Piemonte](/guide/vendere-seminativo-piemonte)
 - [Vigneti in Piemonte](/guide/vendere-vigneto-piemonte)
 
+## Valori agricoli medi per provincia in Piemonte
+
+Le tabelle dell’Agenzia delle Entrate, regione agraria per regione agraria:
+
+- [Alessandria (2021)](/valori-agricoli-medi/alessandria)
+- [Asti (2023)](/valori-agricoli-medi/asti)
+- [Biella (2023)](/valori-agricoli-medi/biella)
+- [Cuneo (2024)](/valori-agricoli-medi/cuneo)
+- [Novara (2023)](/valori-agricoli-medi/novara)
+- [Torino (2021)](/valori-agricoli-medi/torino)
+- [Verbano-Cusio-Ossola (2023)](/valori-agricoli-medi/verbano-cusio-ossola)
+- [Vercelli (2019)](/valori-agricoli-medi/vercelli)
+
 ## Cosa preparare
 
 Le regole sono nazionali anche in Piemonte: certificato di destinazione urbanistica del Comune, [prelazione agraria](/guide/prelazione-agraria) di affittuario o confinante coltivatore, imposta di registro a carico di chi compra.

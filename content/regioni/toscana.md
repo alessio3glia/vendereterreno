@@ -80,6 +80,18 @@ Ecco i valori per coltura e zona che il CREA ha rilevato nel 2024:
 - [Seminativi in Toscana](/guide/vendere-seminativo-toscana)
 - [Vigneti in Toscana](/guide/vendere-vigneto-toscana)
 
+## Valori agricoli medi per provincia in Toscana
+
+Le tabelle dell’Agenzia delle Entrate, regione agraria per regione agraria:
+
+- [Arezzo (2021)](/valori-agricoli-medi/arezzo)
+- [Firenze (2022)](/valori-agricoli-medi/firenze)
+- [Livorno (2022)](/valori-agricoli-medi/livorno)
+- [Lucca (2022)](/valori-agricoli-medi/lucca)
+- [Massa-Carrara (2021)](/valori-agricoli-medi/massa-carrara)
+- [Pisa (2023)](/valori-agricoli-medi/pisa)
+- [Siena (2021)](/valori-agricoli-medi/siena)
+
 ## Cosa preparare
 
 Le leggi sulla vendita valgono in tutta Italia, Toscana compresa: servono il [certificato di destinazione urbanistica](/guide/certificato-di-destinazione-urbanistica) e la verifica della [prelazione agraria](/guide/prelazione-agraria).

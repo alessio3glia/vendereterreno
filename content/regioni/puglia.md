@@ -48,6 +48,12 @@ Il CREA ha raccolto per il 2024 queste quotazioni, in euro per ettaro:
 |---|---|---|
 | Puglia | valore dell’autorizzazione al reimpianto del vigneto, compreso nel prezzo | 2.000–4.000 (prima 7.000–10.000) |
 
+## Valori agricoli medi per provincia in Puglia
+
+Le tabelle dell’Agenzia delle Entrate, regione agraria per regione agraria:
+
+- [Foggia (2019)](/valori-agricoli-medi/foggia)
+
 ## I passaggi della vendita
 
 Le regole sono nazionali anche in Puglia: certificato di destinazione urbanistica del Comune, [prelazione agraria](/guide/prelazione-agraria) di affittuario o confinante coltivatore, imposta di registro a carico di chi compra.

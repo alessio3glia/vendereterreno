@@ -67,6 +67,12 @@ Ecco i valori per coltura e zona che il CREA ha rilevato nel 2024:
 - [Seminativi in Trentino-Alto Adige](/guide/vendere-seminativo-trentino-alto-adige)
 - [Vigneti in Trentino-Alto Adige](/guide/vendere-vigneto-trentino-alto-adige)
 
+## Valori agricoli medi per provincia in Trentino-Alto Adige
+
+Le tabelle dell’Agenzia delle Entrate, regione agraria per regione agraria:
+
+- [Bolzano (2022)](/valori-agricoli-medi/bolzano)
+
 ## Prima di mettere in vendita
 
 Le regole sono nazionali anche in Trentino-Alto Adige: certificato di destinazione urbanistica del Comune, [prelazione agraria](/guide/prelazione-agraria) di affittuario o confinante coltivatore, imposta di registro a carico di chi compra.

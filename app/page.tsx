@@ -115,6 +115,9 @@ export default function Home() {
             </div>
             <p>Per ogni regione i valori medi del CREA per montagna, collina e pianura, e le quotazioni per vigneti, oliveti, seminativi e frutteti.</p>
           </div>
+          <p style={{ marginBottom: 14 }}>
+            E i <Link href="/valori-agricoli-medi">valori agricoli medi di {tutti("luogo").length} province</Link>, regione agraria per regione agraria.
+          </p>
           <div className="attivita-chip">
             {regioni.map((r) => (
               <Link href={r.url} key={r.url}>{r.luogo ?? r.titolo}</Link>

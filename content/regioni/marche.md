@@ -58,6 +58,15 @@ Ecco i valori per coltura e zona che il CREA ha rilevato nel 2024:
 
 - [Terreni orticoli nelle Marche](/guide/vendere-terreno-orticolo-marche)
 
+## Valori agricoli medi per provincia nelle Marche
+
+Le tabelle dell’Agenzia delle Entrate, regione agraria per regione agraria:
+
+- [Ancona (2023)](/valori-agricoli-medi/ancona)
+- [Ascoli Piceno (2022)](/valori-agricoli-medi/ascoli-piceno)
+- [Macerata (2022)](/valori-agricoli-medi/macerata)
+- [Pesaro e Urbino (2022)](/valori-agricoli-medi/pesaro-e-urbino)
+
 ## I passaggi della vendita
 
 Le regole sono nazionali anche nelle Marche: certificato di destinazione urbanistica del Comune, [prelazione agraria](/guide/prelazione-agraria) di affittuario o confinante coltivatore, imposta di registro a carico di chi compra.

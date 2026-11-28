@@ -46,6 +46,12 @@ Le quotazioni riportate dal CREA per il 2024, raccolte da operatori e testimoni 
 | Valle d’Aosta | vigneti, valore ritenuto equo | 40.000–90.000 |
 | Media e alta Valle, aree vocate DOP | vigneti di pregio | fino a 150.000–200.000 |
 
+## Valori agricoli medi per provincia in Valle d’Aosta
+
+Le tabelle dell’Agenzia delle Entrate, regione agraria per regione agraria:
+
+- [Aosta (2021)](/valori-agricoli-medi/aosta)
+
 ## Cosa preparare
 
 Che il terreno sia in Valle d’Aosta o altrove, i passaggi sono gli stessi: [documenti](/guide/documenti-per-vendere-un-terreno), [prelazione](/guide/prelazione-agraria), preliminare e rogito.

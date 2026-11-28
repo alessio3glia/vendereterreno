@@ -69,7 +69,7 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
             <Link href="/regioni">Prezzi per regione</Link>
             <Link href="/guide">Guide</Link>
             <Link href="/guide/prelazione-agraria">Prelazione</Link>
-            {haLuoghi && <Link href={`/${C.luoghi.base}`}>Città</Link>}
+            {haLuoghi && <Link href={`/${C.luoghi.base}`}>Valori agricoli medi</Link>}
             <a href="#preventivo" className="btn btn-pieno btn-piccolo">
               <span className="solo-largo">Valutazione gratuita</span>
               <span className="solo-stretto">Valutazione</span>
@@ -83,7 +83,7 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
               { href: '/guide/quanto-vale-un-terreno-agricolo', nome: 'Quanto vale' },
               { href: '/guide/prelazione-agraria', nome: 'Prelazione agraria' },
               { href: '/guide/tasse-vendita-terreno-agricolo', nome: 'Tasse' },
-              ...(haLuoghi ? [{ href: `/${C.luoghi.base}`, nome: 'Città' }] : []),
+              ...(haLuoghi ? [{ href: `/${C.luoghi.base}`, nome: 'Valori agricoli medi' }] : []),
             ]}
           />
         </div>

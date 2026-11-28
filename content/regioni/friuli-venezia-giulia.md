@@ -64,6 +64,15 @@ Ecco i valori per coltura e zona che il CREA ha rilevato nel 2024:
 - [Seminativi in Friuli-Venezia Giulia](/guide/vendere-seminativo-friuli-venezia-giulia)
 - [Vigneti in Friuli-Venezia Giulia](/guide/vendere-vigneto-friuli-venezia-giulia)
 
+## Valori agricoli medi per provincia in Friuli-Venezia Giulia
+
+Le tabelle dell’Agenzia delle Entrate, regione agraria per regione agraria:
+
+- [Gorizia (2023)](/valori-agricoli-medi/gorizia)
+- [Pordenone (2022)](/valori-agricoli-medi/pordenone)
+- [Trieste (2023)](/valori-agricoli-medi/trieste)
+- [Udine (2022)](/valori-agricoli-medi/udine)
+
 ## Cosa preparare
 
 Le leggi sulla vendita valgono in tutta Italia, Friuli-Venezia Giulia compresa: servono il [certificato di destinazione urbanistica](/guide/certificato-di-destinazione-urbanistica) e la verifica della [prelazione agraria](/guide/prelazione-agraria).

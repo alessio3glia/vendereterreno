@@ -24,5 +24,5 @@ export default async function Page({ params }: { params: Promise<{ sezione: stri
   const { sezione, slug } = await params
   const l = sezione === C.luoghi.base ? trova('luogo', slug) : undefined
   if (!l) notFound()
-  return <Cornice html={paginaContenuto(l)} titoloModulo={l.luogo ? `Trova un professionista a ${l.luogo}` : undefined} />
+  return <Cornice html={paginaContenuto(l)} titoloModulo={l.luogo ? `Vendi un terreno in provincia di ${l.luogo}? Valutazione gratuita` : undefined} />
 }

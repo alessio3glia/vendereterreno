@@ -51,6 +51,13 @@ Le quotazioni riportate dal CREA per il 2024, raccolte da operatori e testimoni 
 | Messinese | vivai | oltre 150.000, fino a 250.000 |
 | Pendici dell’Etna | vigneti DOC | media 60.000, fino a 100.000 |
 
+## Valori agricoli medi per provincia in Sicilia
+
+Le tabelle dell’Agenzia delle Entrate, regione agraria per regione agraria:
+
+- [Catania (2019)](/valori-agricoli-medi/catania)
+- [Siracusa (2021)](/valori-agricoli-medi/siracusa)
+
 ## I passaggi della vendita
 
 Le regole sono nazionali anche in Sicilia: certificato di destinazione urbanistica del Comune, [prelazione agraria](/guide/prelazione-agraria) di affittuario o confinante coltivatore, imposta di registro a carico di chi compra.

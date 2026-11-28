@@ -56,7 +56,7 @@ export const SITO_CONFIG = {
 
   crm: { pipeline: 'Vendita terreni', fonte: 'Sito vendereterreno.com' },
 
-  luoghi: { base: 'citta', nome: 'Città', titoloElenco: 'Vendere un terreno, città per città' },
+  luoghi: { base: 'valori-agricoli-medi', nome: 'Provincia', titoloElenco: 'Valori agricoli medi per provincia' },
 
   temi: {
     generale: { nome: 'Per iniziare', descrizione: 'Il percorso completo: dalla valutazione al rogito.' },

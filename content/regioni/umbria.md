@@ -56,6 +56,12 @@ Il CREA ha raccolto per il 2024 queste quotazioni, in euro per ettaro:
 
 - [Seminativi in Umbria](/guide/vendere-seminativo-umbria)
 
+## Valori agricoli medi per provincia in Umbria
+
+Le tabelle dell’Agenzia delle Entrate, regione agraria per regione agraria:
+
+- [Perugia (2019)](/valori-agricoli-medi/perugia)
+
 ## I passaggi della vendita
 
 Le regole sono nazionali anche in Umbria: certificato di destinazione urbanistica del Comune, [prelazione agraria](/guide/prelazione-agraria) di affittuario o confinante coltivatore, imposta di registro a carico di chi compra.

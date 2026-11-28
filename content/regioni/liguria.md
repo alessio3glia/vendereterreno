@@ -49,6 +49,14 @@ Ecco i valori per coltura e zona che il CREA ha rilevato nel 2024:
 | Piana di Taggia e di Camporosso | terreni irrigui | fino a 40–50 €/m², cioè 400.000–500.000 |
 | Piana di Taggia e di Camporosso | terreni sotto serra | fino a 100 €/m², cioè circa 1 milione |
 
+## Valori agricoli medi per provincia in Liguria
+
+Le tabelle dell’Agenzia delle Entrate, regione agraria per regione agraria:
+
+- [Genova (2014)](/valori-agricoli-medi/genova)
+- [La Spezia (2018)](/valori-agricoli-medi/la-spezia)
+- [Savona (2020)](/valori-agricoli-medi/savona)
+
 ## Cosa preparare
 
 Che il terreno sia in Liguria o altrove, i passaggi sono gli stessi: [documenti](/guide/documenti-per-vendere-un-terreno), [prelazione](/guide/prelazione-agraria), preliminare e rogito.

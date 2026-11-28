@@ -50,6 +50,14 @@ Il CREA ha raccolto per il 2024 queste quotazioni, in euro per ettaro:
 | Maccarese (Roma) | ortive irrigue | circa 110.000 |
 | Castelli Romani | vigneti | circa 75.000, casi sporadici |
 
+## Valori agricoli medi per provincia nel Lazio
+
+Le tabelle dell’Agenzia delle Entrate, regione agraria per regione agraria:
+
+- [Frosinone (2022)](/valori-agricoli-medi/frosinone)
+- [Latina (2006)](/valori-agricoli-medi/latina)
+- [Roma (2022)](/valori-agricoli-medi/roma)
+
 ## I passaggi della vendita
 
 Le leggi sulla vendita valgono in tutta Italia, Lazio compresa: servono il [certificato di destinazione urbanistica](/guide/certificato-di-destinazione-urbanistica) e la verifica della [prelazione agraria](/guide/prelazione-agraria).

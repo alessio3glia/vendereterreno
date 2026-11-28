@@ -1,0 +1,76 @@
+---
+titolo: 'Valori agricoli medi Forlì-Cesena, regione agraria n. 6 (Colline Savio Rubicone): prezzi per ettaro 2023'
+descrizione: 'Valori agricoli medi 2023 della regione agraria n. 6 (Colline Savio Rubicone) in provincia di Forlì-Cesena (Borghi, Mercato Saraceno, Montiano…): 23 colture, in euro per ettaro.'
+madre: forli-cesena
+luogo: Forlì-Cesena
+breve: in provincia di Forlì-Cesena
+tema: ''
+dati:
+  Provincia: Forlì-Cesena
+  Regione agraria: n. 6, Colline Savio Rubicone
+  Annualità: '2023'
+  Comuni: '6'
+  Seminativo: 17.000 €/ha
+faq:
+- d: Quanto vale un ettaro di seminativo nella regione agraria n. 6 (Colline Savio Rubicone) di Forlì-Cesena?
+  r: Il valore agricolo medio 2023 è 17.000 € per ettaro.
+- d: Quali comuni fanno parte della regione agraria n. 6 (Colline Savio Rubicone) di Forlì-Cesena?
+  r: Borghi, Mercato Saraceno, Montiano, Roncofreddo, Sarsina, Sogliano al Rubicone.
+fonti:
+- nome: Agenzia delle Entrate, valori agricoli medi
+  url: https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/valori-agricoli-medi
+- nome: CREA, Indagine sul mercato fondiario in Italia, Rapporto 2024
+  url: https://www.crea.gov.it/documents/68457/0/CREA-PB+-+Rapporto+PR+2024.pdf/27ada155-40fc-c33e-316e-8079673c2743?t=1761913560930
+pubblicato: '2026-11-28'
+aggiornato: '2026-11-28'
+---
+
+# Valori agricoli medi 2023: regione agraria n. 6 (Colline Savio Rubicone), provincia di Forlì-Cesena
+
+**La regione agraria n. 6 (Colline Savio Rubicone) della provincia di Forlì-Cesena comprende 6 comuni: Borghi, Mercato Saraceno, Montiano, Roncofreddo, Sarsina, Sogliano al Rubicone. Per l’annualità 2023 la commissione provinciale ha fissato valori per 23 tipi di coltura, dai 2.000 € per ettaro di incolto sterile ai 30.400 € di frutteto di actinidia.**
+
+## Valore agricolo medio per ettaro
+
+| Coltura | Valore agricolo medio (€/ha) |
+|---|---|
+| Frutteto di actinidia | 30.400 € |
+| Vigneto | 30.000 € |
+| Vivaio | 30.000 € |
+| Orto irriguo e/o coltura floreale | 28.000 € |
+| Frutteto irriguo di pomacee | 27.900 € |
+| Frutteto irriguo di drupacee | 27.000 € |
+| Uliveto | 27.000 € |
+| Frutteto di pomacee | 23.400 € |
+| Frutteto di drupacee | 22.500 € |
+| Pioppeto oltre 7 anni | 18.000 € |
+| Seminativo | 17.000 € |
+| Pioppeto da 0 a 7 anni | 13.000 € |
+| Prato | 9.000 € |
+| Bosco ad alto fusto oltre 25 anni | 7.000 € |
+| Castagneto da frutto - governato | 7.000 € |
+| Bosco ad alto fusto da 0 a 25 anni | 6.000 € |
+| Bosco ceduo - governato | 6.000 € |
+| Castagneto da paleria | 5.000 € |
+| Coltivo abbandonato | 5.000 € |
+| Bosco ceduo - degradato | 4.000 € |
+| Castagneto da frutto - degradato | 4.000 € |
+| Pascolo | 4.000 € |
+| Incolto sterile | 2.000 € |
+
+Fonte: Agenzia delle Entrate, Ufficio provinciale di Forlì-Cesena, valori agricoli medi annualità 2023.
+
+## Comuni della regione agraria n. 6 (Colline Savio Rubicone)
+
+Borghi, Mercato Saraceno, Montiano, Roncofreddo, Sarsina, Sogliano al Rubicone.
+
+## Il confronto in provincia
+
+Per il seminativo il valore qui è 17.000 € per ettaro: circa il 5% in più della mediana delle regioni agrarie della provincia (16.150 €).
+
+## Cosa significano questi numeri
+
+I valori agricoli medi sono valori amministrativi fissati ogni anno per regione agraria e coltura: utili come riferimento, ma il prezzo di vendita dipende dal mercato, dall’irrigazione, dall’accesso e dagli impianti. Le quotazioni di mercato in Emilia-Romagna sono nella [pagina regionale](/regioni/emilia-romagna).
+
+## Una stima per il tuo terreno
+
+Con il modulo qui sotto chiedi una valutazione gratuita e riservata.

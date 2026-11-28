@@ -78,6 +78,18 @@ Ecco i valori per coltura e zona che il CREA ha rilevato nel 2024:
 - [Seminativi in Veneto](/guide/vendere-seminativo-veneto)
 - [Vigneti in Veneto](/guide/vendere-vigneto-veneto)
 
+## Valori agricoli medi per provincia in Veneto
+
+Le tabelle dell’Agenzia delle Entrate, regione agraria per regione agraria:
+
+- [Belluno (2023)](/valori-agricoli-medi/belluno)
+- [Padova (2023)](/valori-agricoli-medi/padova)
+- [Rovigo (2019)](/valori-agricoli-medi/rovigo)
+- [Treviso (2023)](/valori-agricoli-medi/treviso)
+- [Venezia (2024)](/valori-agricoli-medi/venezia)
+- [Verona (2021)](/valori-agricoli-medi/verona)
+- [Vicenza (2023)](/valori-agricoli-medi/vicenza)
+
 ## Cosa preparare
 
 Che il terreno sia in Veneto o altrove, i passaggi sono gli stessi: [documenti](/guide/documenti-per-vendere-un-terreno), [prelazione](/guide/prelazione-agraria), preliminare e rogito.
