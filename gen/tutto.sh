@@ -4,4 +4,4 @@
 set -e
 cd "$(dirname "$0")"
 rm -rf ../content
-python3 guide.py && python3 guide2.py && python3 vam.py && python3 colture.py && python3 sfoltisci.py ../content/guide && python3 regioni.py
+python3 guide.py && python3 guide2.py && python3 guide3.py && python3 vam.py && python3 colture.py && python3 sfoltisci.py ../content/guide && python3 regioni.py

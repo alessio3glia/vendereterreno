@@ -15,6 +15,13 @@ def scrivi(cartella, slug, meta, corpo):
 
 NT = 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:'
 F = {
+    'l207': ('Legge 30 dicembre 2024, n. 207, art. 1, comma 30 (rivalutazione a regime di terreni e partecipazioni)', NT + 'stato:legge:2024-12-30;207'),
+    'fisco7': ('Fisco7, rivalutazione dei terreni a regime: perizia e versamento entro il 30 novembre (novembre 2025)', 'https://www.fisco7.it/2025/11/rivalutazione-aree-edificabile-a-regime-la-scadenza-del-1-dicembre/'),
+    'l168': ('Legge 20 novembre 2017, n. 168, art. 3 (domini collettivi e usi civici)', NT + 'stato:legge:2017-11-20;168'),
+    'l1766': ('Legge 16 giugno 1927, n. 1766 (riordinamento degli usi civici)', NT + 'stato:legge:1927-06-16;1766'),
+    'dpr327': ('D.P.R. 8 giugno 2001, n. 327 (Testo unico sulle espropriazioni)', NT + 'stato:decreto.del.presidente.della.repubblica:2001-06-08;327'),
+    'cost181': ('Corte costituzionale, sentenza n. 181 del 2011 (indennità di esproprio delle aree non edificabili)', 'https://www.cortecostituzionale.it/actionSchedaPronuncia.do?anno=2011&numero=181'),
+    'tub40bis': ('D.Lgs. 1 settembre 1993, n. 385 (TUB), art. 40-bis (cancellazione delle ipoteche)', NT + 'stato:decreto.legislativo:1993-09-01;385~art40bis'),
     'l590': ('Legge 26 maggio 1965, n. 590, art. 8 (prelazione dell’affittuario coltivatore)', NT + 'stato:legge:1965-05-26;590~art8'),
     'l817': ('Legge 14 agosto 1971, n. 817, art. 7 (prelazione del confinante)', NT + 'stato:legge:1971-08-14;817~art7'),
     'l36_2024': ('Legge 15 marzo 2024, n. 36 (imprenditoria giovanile in agricoltura)', NT + 'stato:legge:2024-03-15;36'),
