@@ -76,6 +76,8 @@ Ecco i valori per coltura e zona che il CREA ha rilevato nel 2024:
 
 ## Per tipo di terreno in Toscana
 
+- [Boschi in Toscana](/guide/vendere-bosco-toscana)
+- [Frutteti in Toscana](/guide/vendere-frutteto-toscana)
 - [Oliveti in Toscana](/guide/vendere-oliveto-toscana)
 - [Seminativi in Toscana](/guide/vendere-seminativo-toscana)
 - [Vigneti in Toscana](/guide/vendere-vigneto-toscana)

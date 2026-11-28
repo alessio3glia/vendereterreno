@@ -75,7 +75,12 @@ Ecco i valori per coltura e zona che il CREA ha rilevato nel 2024:
 
 ## Per tipo di terreno in Veneto
 
+- [Boschi in Veneto](/guide/vendere-bosco-veneto)
+- [Frutteti in Veneto](/guide/vendere-frutteto-veneto)
+- [Oliveti in Veneto](/guide/vendere-oliveto-veneto)
+- [Prati e pascoli in Veneto](/guide/vendere-prato-o-pascolo-veneto)
 - [Seminativi in Veneto](/guide/vendere-seminativo-veneto)
+- [Terreni orticoli in Veneto](/guide/vendere-terreno-orticolo-veneto)
 - [Vigneti in Veneto](/guide/vendere-vigneto-veneto)
 
 ## Valori agricoli medi per provincia in Veneto

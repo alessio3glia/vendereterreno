@@ -1,6 +1,6 @@
 ---
-titolo: 'Valori agricoli medi Roma, regione agraria n. 1 (Alto Aniene): prezzi per ettaro 2022'
-descrizione: 'Valori agricoli medi 2022 della regione agraria n. 1 (Alto Aniene) in provincia di Roma (Affile, Agosta, Anticoli Corrado…): 20 colture, in euro per ettaro.'
+titolo: 'Valori agricoli medi Roma, regione agraria n. 1 (Alto Aniene): prezzi per ettaro 2026'
+descrizione: 'Valori agricoli medi 2026 della regione agraria n. 1 (Alto Aniene) in provincia di Roma (Affile, Agosta, Anticoli Corrado…): 20 colture, in euro per ettaro.'
 madre: roma
 luogo: Roma
 breve: in provincia di Roma
@@ -8,15 +8,17 @@ tema: ''
 dati:
   Provincia: Roma
   Regione agraria: n. 1, Alto Aniene
-  Annualità: '2022'
+  Annualità: '2026'
   Comuni: '33'
   Seminativo: 12.300 €/ha
 faq:
 - d: Quanto vale un ettaro di seminativo nella regione agraria n. 1 (Alto Aniene) di Roma?
-  r: Il valore agricolo medio 2022 è 12.300 € per ettaro.
+  r: Il valore agricolo medio 2026 è 12.300 € per ettaro.
 - d: Quali comuni fanno parte della regione agraria n. 1 (Alto Aniene) di Roma?
   r: Affile, Agosta, Anticoli Corrado, Arcinazzo Romano, Arsoli, Camerata Nuova, Mandela, Canterano, Capranica Prenestina, Cerreto Laziale, Cervara di Roma, Ciciliano, Cineto Romano, Gerano, Jenne, Licenza, Marano Equo, Monteflavio, Percile, Riofreddo, Rocca Canterano, Roccagiovine, Rocca Santo Stefano, Roiate, Roviano, Sambuci, San Polo dei Cavalieri, Saracinesco, Subiaco, Vallepietra, Vallinfreda, Vicovaro, Vivaro Romano.
 fonti:
+- nome: Regione Lazio, Commissione provinciale espropri, VAM 2026 provincia di Roma
+  url: https://regione.lazio.it/sites/default/files/2026-01/VAM-Roma-2026.pdf
 - nome: Agenzia delle Entrate, valori agricoli medi
   url: https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/valori-agricoli-medi
 - nome: CREA, Indagine sul mercato fondiario in Italia, Rapporto 2024
@@ -25,9 +27,9 @@ pubblicato: '2026-11-28'
 aggiornato: '2026-11-28'
 ---
 
-# Valori agricoli medi 2022: regione agraria n. 1 (Alto Aniene), provincia di Roma
+# Valori agricoli medi 2026: regione agraria n. 1 (Alto Aniene), provincia di Roma
 
-**La regione agraria n. 1 (Alto Aniene) della provincia di Roma comprende 33 comuni: Affile, Agosta, Anticoli Corrado, Arcinazzo Romano, Arsoli, Camerata Nuova e altri. Per l’annualità 2022 la commissione provinciale ha fissato valori per 20 tipi di coltura, dai 1.400 € per ettaro di incolto produttivo ai 32.300 € di orto irriguo.**
+**La regione agraria n. 1 (Alto Aniene) della provincia di Roma comprende 33 comuni: Affile, Agosta, Anticoli Corrado, Arcinazzo Romano, Arsoli, Camerata Nuova e altri. Per l’annualità 2026 la commissione provinciale ha fissato valori per 20 tipi di coltura, dai 1.400 € per ettaro di incolto prod. ai 32.300 € di orto irriguo.**
 
 ## Le colture della regione agraria n. 1 (Alto Aniene)
 
@@ -38,23 +40,23 @@ aggiornato: '2026-11-28'
 | Frutteto | 26.100 € |
 | Vigneto | 26.100 € |
 | Uliveto | 21.900 € |
-| Seminativo arborato irriguo | 20.400 € |
-| Seminativo irriguo | 20.400 € |
+| Sem. irriguo | 20.400 € |
+| Sem. arb. irr. | 20.400 € |
 | Castagneto | 16.100 € |
 | Seminativo | 12.300 € |
-| Seminativo arborato | 12.300 € |
+| Sem. arborato | 12.300 € |
 | Prato | 11.400 € |
-| Prato arborato | 11.400 € |
-| Bosco d’alto fusto | 4.200 € |
+| Prato arb. | 11.400 € |
+| Bosco a. fus. | 4.200 € |
 | Canneto | 4.000 € |
 | Pascolo | 4.000 € |
-| Pascolo arborato | 4.000 € |
-| Pascolo cespugliato | 4.000 € |
+| Pascolo arb. | 4.000 € |
+| Pascolo ces. | 4.000 € |
 | Bosco ceduo | 3.600 € |
 | Bosco misto | 3.200 € |
-| Incolto produttivo | 1.400 € |
+| Incolto prod. | 1.400 € |
 
-Fonte: Agenzia delle Entrate, Ufficio provinciale di Roma, valori agricoli medi annualità 2022.
+Fonte: Regione Lazio, Commissione provinciale espropri, valori agricoli medi 2026.
 
 ## Dove vale questa tabella
 

@@ -1,6 +1,6 @@
 ---
 titolo: 'Vendere un vigneto in Trentino-Alto Adige: prezzi per ettaro 2024 zona per zona'
-descrizione: 'Quanto valgono i vigneti in Trentino-Alto Adige: 4 quotazioni per zona rilevate dal CREA nel 2024, cosa fa salire il prezzo e i passaggi per vendere.'
+descrizione: 'Quanto valgono i vigneti in Trentino-Alto Adige: 4 quotazioni per zona rilevate dal CREA nel 2024, i valori agricoli medi delle province e i passaggi per vendere.'
 tema: tipi
 breve: Vigneti in Trentino-Alto Adige
 dati:
@@ -16,6 +16,8 @@ fonti:
   url: https://www.crea.gov.it/documents/68457/0/CREA-PB+-+Rapporto+PR+2024.pdf/27ada155-40fc-c33e-316e-8079673c2743?t=1761913560930
 - nome: CREA, pagina dell’Indagine sul mercato fondiario
   url: https://www.crea.gov.it/web/politiche-e-bioeconomia/-/indagine-mercato-fondiario
+- nome: Agenzia delle Entrate, valori agricoli medi
+  url: https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/valori-agricoli-medi
 pubblicato: '2026-11-28'
 aggiornato: '2026-11-28'
 ---
@@ -34,6 +36,24 @@ aggiornato: '2026-11-28'
 | Alto Adige | vigneti | 350.000–700.000 |
 
 Le quotazioni più alte riguardano Piana Rotaliana (vigneti, 550.000–600.000 €/ha), le più basse Asta dell’Adige (Trentino) (vigneti DOC, intorno a 250.000 €/ha): anche dentro la stessa regione la zona conta quanto la coltura.
+
+## I valori agricoli medi provincia per provincia
+
+I valori agricoli medi ufficiali per la coltura “vigneto”, dal più basso al più alto tra le regioni agrarie di ogni provincia:
+
+| Provincia | Anno | Valore agricolo medio (€/ha) |
+|---|---|---|
+| [Bolzano](/valori-agricoli-medi/bolzano) | 2022 | 240.000 |
+
+## Dove la coltura “vigneto” vale di più
+
+Le regioni agrarie con il valore agricolo medio più alto, con alcuni dei loro comuni:
+
+- **240.000 €/ha** – [Bolzano, regione agraria n. 3 (Val Passiria)](/valori-agricoli-medi/bolzano/regione-agraria-3-val-passiria): Caines .kuens., Moso in Passiria .moos in Passeier., Rifiano . Riffian.
+- **240.000 €/ha** – [Bolzano, regione agraria n. 4 (Valle Isarco di Bressanone)](/valori-agricoli-medi/bolzano/regione-agraria-4-valle-isarco-di-bressanone): Bressanone .brixen., Fortezza .franzensfeste., Luson . Luesen.
+- **240.000 €/ha** – [Bolzano, regione agraria n. 7 (Val Venosta di Silandro)](/valori-agricoli-medi/bolzano/regione-agraria-7-val-venosta-di-silandro): Castelbello .kastelbell., Castelbello Ciardes .kastelbell- C Tschars., Laces .latsch.
+- **240.000 €/ha** – [Bolzano, regione agraria n. 8 (Montagna di Renon e Monti Sarentini)](/valori-agricoli-medi/bolzano/regione-agraria-8-montagna-di-renon-e-monti-sarentini): Omuni Di: Barbiano .barbian., Chiusa .klausen., Fie’ Allo Sciliar .vols Am Schlern
+- **240.000 €/ha** – [Bolzano, regione agraria n. 10 (Val D Adige di Merano)](/valori-agricoli-medi/bolzano/regione-agraria-10-val-d-adige-di-merano): Cermes .tscherms., Andriano .andrian., Avelengo .hafling.
 
 Dati CREA 2024 da indagine presso operatori locali: un riferimento, non un listino.
 

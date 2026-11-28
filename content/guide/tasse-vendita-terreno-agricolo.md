@@ -53,4 +53,4 @@ L’agevolazione si perde se entro **cinque anni** il terreno viene rivenduto o 
 
 Il compratore ragiona sul costo totale. Un coltivatore diretto che può usare l’agevolazione risparmia molto rispetto a un investitore: spesso è lui il compratore più forte. Per le tue tasse, invece, vedi la [plusvalenza](/guide/plusvalenza-vendita-terreno).
 
-Le regole fiscali cambiano spesso: il calcolo va confermato dal notaio prima del rogito.
+Per una stima immediata usa il [calcolo delle imposte sull’acquisto](/calcolo-imposte-terreno). Le regole fiscali cambiano spesso: il calcolo va confermato dal notaio prima del rogito.

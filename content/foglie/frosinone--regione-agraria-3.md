@@ -1,6 +1,6 @@
 ---
-titolo: 'Valori agricoli medi Frosinone, regione agraria n. 3: prezzi per ettaro 2022'
-descrizione: 'Valori agricoli medi 2022 della regione agraria n. 3 in provincia di Frosinone (Morolo, Patrica, Sgurgola…): 17 colture, in euro per ettaro.'
+titolo: 'Valori agricoli medi Frosinone, regione agraria n. 3: prezzi per ettaro 2026'
+descrizione: 'Valori agricoli medi 2026 della regione agraria n. 3 in provincia di Frosinone (Morolo, Patrica, Sgurgola…): 18 colture, in euro per ettaro.'
 madre: frosinone
 luogo: Frosinone
 breve: in provincia di Frosinone
@@ -8,15 +8,17 @@ tema: ''
 dati:
   Provincia: Frosinone
   Regione agraria: n. 3
-  Annualità: '2022'
+  Annualità: '2026'
   Comuni: '4'
-  Seminativo: 10.100 €/ha
+  Seminativo: 11.700 €/ha
 faq:
 - d: Quanto vale un ettaro di seminativo nella regione agraria n. 3 di Frosinone?
-  r: Il valore agricolo medio 2022 è 10.100 € per ettaro.
+  r: Il valore agricolo medio 2026 è 11.700 € per ettaro.
 - d: Quali comuni fanno parte della regione agraria n. 3 di Frosinone?
   r: Morolo, Patrica, Sgurgola, Supino.
 fonti:
+- nome: Regione Lazio, Commissione provinciale espropri, VAM 2026 provincia di Frosinone
+  url: https://regione.lazio.it/sites/default/files/2026-03/VAM-frosinone-2026.pdf
 - nome: Agenzia delle Entrate, valori agricoli medi
   url: https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/valori-agricoli-medi
 - nome: CREA, Indagine sul mercato fondiario in Italia, Rapporto 2024
@@ -25,33 +27,34 @@ pubblicato: '2026-11-28'
 aggiornato: '2026-11-28'
 ---
 
-# Valori agricoli medi 2022: regione agraria n. 3, provincia di Frosinone
+# Valori agricoli medi 2026: regione agraria n. 3, provincia di Frosinone
 
-**La regione agraria n. 3 della provincia di Frosinone comprende 4 comuni: Morolo, Patrica, Sgurgola, Supino. Per l’annualità 2022 la commissione provinciale ha fissato valori per 17 tipi di coltura, dai 1.900 € per ettaro di incolto promiscuo ai 31.300 € di orto irriguo.**
+**La regione agraria n. 3 della provincia di Frosinone comprende 4 comuni: Morolo, Patrica, Sgurgola, Supino. Per l’annualità 2026 la commissione provinciale ha fissato valori per 18 tipi di coltura, dai 2.300 € per ettaro di incolto promiscuo ai 36.400 € di orto irriguo.**
 
 ## Valore agricolo medio per ettaro
 
 | Coltura | Valore agricolo medio (€/ha) |
 |---|---|
-| Orto irriguo | 31.300 € |
-| Seminativo irriguo | 24.500 € |
-| Seminativo arborato irriguo | 23.100 € |
-| Vigneto | 13.900 € |
-| Uliveto | 13.000 € |
-| Seminativo arborato | 12.700 € |
-| Seminativo | 10.100 € |
-| Prato arborato | 9.800 € |
-| Prato | 9.200 € |
-| Castagneto da frutto | 8.600 € |
-| Frutteto | 8.600 € |
-| Bosco d’alto fusto | 6.700 € |
-| Bosco ceduo | 5.500 € |
-| Pascolo arborato | 3.200 € |
-| Pascolo cespugliato | 2.700 € |
-| Pascolo | 2.400 € |
-| Incolto promiscuo | 1.900 € |
+| Orto irriguo | 36.400 € |
+| Seminativo irriguo | 28.600 € |
+| Sem.arb.irriguo | 26.900 € |
+| Vigneto | 16.100 € |
+| Uliveto | 15.200 € |
+| Seminativo arborato | 14.800 € |
+| Seminativo | 11.700 € |
+| Prato arborato | 11.500 € |
+| Prato | 10.800 € |
+| Frutteto | 10.000 € |
+| Castagneto da frutto | 10.000 € |
+| Bosco d'alto fusto | 7.800 € |
+| Bosco ceduo | 6.500 € |
+| Bosco misto | 5.100 € |
+| Pascolo arborato | 3.700 € |
+| Pascolo cespugliato | 3.100 € |
+| Pascolo | 2.700 € |
+| Incolto promiscuo | 2.300 € |
 
-Fonte: Agenzia delle Entrate, Ufficio provinciale di Frosinone, valori agricoli medi annualità 2022.
+Fonte: Regione Lazio, Commissione provinciale espropri, valori agricoli medi 2026.
 
 ## Dove vale questa tabella
 
@@ -59,7 +62,7 @@ Morolo, Patrica, Sgurgola, Supino.
 
 ## Rispetto al resto della provincia
 
-Per il seminativo il valore qui è 10.100 € per ettaro: circa il 10% in più della mediana delle regioni agrarie della provincia (9.150 €).
+Per il seminativo il valore qui è 11.700 € per ettaro: circa il 6% in più della mediana delle regioni agrarie della provincia (11.000 €).
 
 ## Cosa significano questi numeri
 

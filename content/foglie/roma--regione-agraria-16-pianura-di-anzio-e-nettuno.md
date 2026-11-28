@@ -1,6 +1,6 @@
 ---
-titolo: 'Valori agricoli medi Roma, regione agraria n. 16 (Pianura di Anzio e Nettuno): prezzi per ettaro 2022'
-descrizione: 'Valori agricoli medi 2022 della regione agraria n. 16 (Pianura di Anzio e Nettuno) in provincia di Roma (Anzio, Nettuno, Pomezia…): 16 colture, in euro per ettaro.'
+titolo: 'Valori agricoli medi Roma, regione agraria n. 16 (Pianura di Anzio e Nettuno): prezzi per ettaro 2026'
+descrizione: 'Valori agricoli medi 2026 della regione agraria n. 16 (Pianura di Anzio e Nettuno) in provincia di Roma (Anzio, Nettuno, Pomezia…): 16 colture, in euro per ettaro.'
 madre: roma
 luogo: Roma
 breve: in provincia di Roma
@@ -8,15 +8,17 @@ tema: ''
 dati:
   Provincia: Roma
   Regione agraria: n. 16, Pianura di Anzio e Nettuno
-  Annualità: '2022'
+  Annualità: '2026'
   Comuni: '4'
   Seminativo: 35.000 €/ha
 faq:
 - d: Quanto vale un ettaro di seminativo nella regione agraria n. 16 (Pianura di Anzio e Nettuno) di Roma?
-  r: Il valore agricolo medio 2022 è 35.000 € per ettaro.
+  r: Il valore agricolo medio 2026 è 35.000 € per ettaro.
 - d: Quali comuni fanno parte della regione agraria n. 16 (Pianura di Anzio e Nettuno) di Roma?
   r: Anzio, Nettuno, Pomezia, Ardea.
 fonti:
+- nome: Regione Lazio, Commissione provinciale espropri, VAM 2026 provincia di Roma
+  url: https://regione.lazio.it/sites/default/files/2026-01/VAM-Roma-2026.pdf
 - nome: Agenzia delle Entrate, valori agricoli medi
   url: https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/valori-agricoli-medi
 - nome: CREA, Indagine sul mercato fondiario in Italia, Rapporto 2024
@@ -25,9 +27,9 @@ pubblicato: '2026-11-28'
 aggiornato: '2026-11-28'
 ---
 
-# Valori agricoli medi 2022: regione agraria n. 16 (Pianura di Anzio e Nettuno), provincia di Roma
+# Valori agricoli medi 2026: regione agraria n. 16 (Pianura di Anzio e Nettuno), provincia di Roma
 
-**La regione agraria n. 16 (Pianura di Anzio e Nettuno) della provincia di Roma comprende 4 comuni: Anzio, Nettuno, Pomezia, Ardea. Per l’annualità 2022 la commissione provinciale ha fissato valori per 16 tipi di coltura, dai 4.500 € per ettaro di incolto produttivo ai 61.000 € di orto irriguo.**
+**La regione agraria n. 16 (Pianura di Anzio e Nettuno) della provincia di Roma comprende 4 comuni: Anzio, Nettuno, Pomezia, Ardea. Per l’annualità 2026 la commissione provinciale ha fissato valori per 16 tipi di coltura, dai 4.500 € per ettaro di incolto prod. ai 61.000 € di orto irriguo.**
 
 ## Valore agricolo medio per ettaro
 
@@ -36,21 +38,21 @@ aggiornato: '2026-11-28'
 | Orto irriguo | 61.000 € |
 | Vigneto | 49.000 € |
 | Orto | 48.000 € |
-| Seminativo irriguo | 46.000 € |
+| Sem. irriguo | 46.000 € |
 | Frutteto | 41.000 € |
 | Seminativo | 35.000 € |
-| Seminativo arborato | 35.000 € |
+| Sem. arborato | 35.000 € |
 | Uliveto | 27.400 € |
 | Prato | 27.000 € |
-| Bosco d’alto fusto | 11.700 € |
+| Bosco a. fus. | 11.700 € |
 | Bosco ceduo | 8.300 € |
 | Bosco misto | 8.300 € |
 | Pascolo | 7.600 € |
-| Pascolo arborato | 7.600 € |
-| Pascolo cespugliato | 7.600 € |
-| Incolto produttivo | 4.500 € |
+| Pascolo arb. | 7.600 € |
+| Pascolo ces. | 7.600 € |
+| Incolto prod. | 4.500 € |
 
-Fonte: Agenzia delle Entrate, Ufficio provinciale di Roma, valori agricoli medi annualità 2022.
+Fonte: Regione Lazio, Commissione provinciale espropri, valori agricoli medi 2026.
 
 ## Comuni della regione agraria n. 16 (Pianura di Anzio e Nettuno)
 

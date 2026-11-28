@@ -67,9 +67,11 @@ Il CREA ha raccolto per il 2024 queste quotazioni, in euro per ettaro:
 
 ## Per tipo di terreno in Piemonte
 
+- [Boschi in Piemonte](/guide/vendere-bosco-piemonte)
 - [Frutteti in Piemonte](/guide/vendere-frutteto-piemonte)
 - [Risaie in Piemonte](/guide/vendere-risaia-piemonte)
 - [Seminativi in Piemonte](/guide/vendere-seminativo-piemonte)
+- [Terreni orticoli in Piemonte](/guide/vendere-terreno-orticolo-piemonte)
 - [Vigneti in Piemonte](/guide/vendere-vigneto-piemonte)
 
 ## Valori agricoli medi per provincia in Piemonte

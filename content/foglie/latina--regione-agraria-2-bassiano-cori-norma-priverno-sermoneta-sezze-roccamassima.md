@@ -1,6 +1,6 @@
 ---
-titolo: 'Valori agricoli medi Latina, regione agraria n. 2 (Bassiano-cori- Norma-priverno-sermoneta-sezze-roccamassima): prezzi per ettaro 2006'
-descrizione: 'Valori agricoli medi 2006 della regione agraria n. 2 (Bassiano-cori- Norma-priverno-sermoneta-sezze-roccamassima) in provincia di Latina (Bassiano, Cori, Norma…): 19 colture, in euro per ettaro.'
+titolo: 'Valori agricoli medi Latina, regione agraria n. 2 (Bassiano-cori- Norma-priverno-sermoneta-sezze-roccamassima): prezzi per ettaro 2026'
+descrizione: 'Valori agricoli medi 2026 della regione agraria n. 2 (Bassiano-cori- Norma-priverno-sermoneta-sezze-roccamassima) in provincia di Latina (Bassiano, Cori, Norma…): 19 colture, in euro per ettaro.'
 madre: latina
 luogo: Latina
 breve: in provincia di Latina
@@ -8,15 +8,17 @@ tema: ''
 dati:
   Provincia: Latina
   Regione agraria: n. 2, Bassiano-cori- Norma-priverno-sermoneta-sezze-roccamassima
-  Annualità: '2006'
+  Annualità: '2026'
   Comuni: '7'
-  Seminativo: 14.170 €/ha
+  Seminativo: 16.000 €/ha
 faq:
 - d: Quanto vale un ettaro di seminativo nella regione agraria n. 2 (Bassiano-cori- Norma-priverno-sermoneta-sezze-roccamassima) di Latina?
-  r: Il valore agricolo medio 2006 è 14.170 € per ettaro.
+  r: Il valore agricolo medio 2026 è 16.000 € per ettaro.
 - d: Quali comuni fanno parte della regione agraria n. 2 (Bassiano-cori- Norma-priverno-sermoneta-sezze-roccamassima) di Latina?
   r: Bassiano, Cori, Norma, Priverno, Roccamassima, Sermoneta, Sezze.
 fonti:
+- nome: Regione Lazio, Commissione provinciale espropri, VAM 2026 provincia di Latina
+  url: https://regione.lazio.it/sites/default/files/2026-03/VAM_2026_LT.pdf
 - nome: Agenzia delle Entrate, valori agricoli medi
   url: https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/valori-agricoli-medi
 - nome: CREA, Indagine sul mercato fondiario in Italia, Rapporto 2024
@@ -25,35 +27,35 @@ pubblicato: '2026-11-28'
 aggiornato: '2026-11-28'
 ---
 
-# Valori agricoli medi 2006: regione agraria n. 2 (Bassiano-cori- Norma-priverno-sermoneta-sezze-roccamassima), provincia di Latina
+# Valori agricoli medi 2026: regione agraria n. 2 (Bassiano-cori- Norma-priverno-sermoneta-sezze-roccamassima), provincia di Latina
 
-**La regione agraria n. 2 (Bassiano-cori- Norma-priverno-sermoneta-sezze-roccamassima) della provincia di Latina comprende 7 comuni: Bassiano, Cori, Norma, Priverno, Roccamassima, Sermoneta e altri. Per l’annualità 2006 la commissione provinciale ha fissato valori per 19 tipi di coltura, dai 2.725 € per ettaro di pascolo cespugliato ai 27.795 € di orto irriguo.**
+**La regione agraria n. 2 (Bassiano-cori- Norma-priverno-sermoneta-sezze-roccamassima) della provincia di Latina comprende 7 comuni: Bassiano, Cori, Norma, Priverno, Roccamassima, Sermoneta e altri. Per l’annualità 2026 la commissione provinciale ha fissato valori per 19 tipi di coltura, dai 3.000 € per ettaro di pascolo cespugliato ai 35.000 € di frutteto.**
 
 ## I valori per coltura
 
 | Coltura | Valore agricolo medio (€/ha) |
 |---|---|
-| Orto irriguo | 27.795 € |
-| Frutteto | 23.980 € |
-| Vigneto | 23.435 € |
-| Seminativo irriguo | 22.345 € |
-| Seminativo arborato irriguo | 21.800 € |
-| Orto | 20.710 € |
-| Seminativo | 14.170 € |
-| Prato irriguo | 13.625 € |
-| Uliveto | 13.625 € |
-| Seminativo arborato | 10.900 € |
-| Prato arborato | 9.265 € |
-| Canneto | 8.720 € |
-| Prato | 8.720 € |
-| Bosco ceduo | 7.085 € |
-| Bosco d’alto fusto | 7.085 € |
-| Castagneto | 7.085 € |
-| Pascolo | 5.450 € |
-| Pascolo arborato | 3.270 € |
-| Pascolo cespugliato | 2.725 € |
+| Frutteto | 35.000 € |
+| Vigneto | 32.000 € |
+| Orto irriguo | 29.000 € |
+| Uliveto | 25.000 € |
+| Seminativo irriguo | 24.580 € |
+| Sem.arb. irriguo | 23.980 € |
+| Orto | 22.000 € |
+| Seminativo | 16.000 € |
+| Prato irriguo | 14.990 € |
+| Seminativo arborato | 11.990 € |
+| Prato arborato | 10.195 € |
+| Prato | 9.595 € |
+| Canneto | 9.595 € |
+| Bosco d'alto fusto | 7.800 € |
+| Bosco ceduo | 7.800 € |
+| Castagneto | 7.795 € |
+| Pascolo | 6.000 € |
+| Pascolo arborato | 3.600 € |
+| Pascolo cespugliato | 3.000 € |
 
-Fonte: Agenzia delle Entrate, Ufficio provinciale di Latina, valori agricoli medi annualità 2006.
+Fonte: Regione Lazio, Commissione provinciale espropri, valori agricoli medi 2026.
 
 ## Dove vale questa tabella
 
@@ -61,7 +63,7 @@ Bassiano, Cori, Norma, Priverno, Roccamassima, Sermoneta, Sezze.
 
 ## Latina: il confronto
 
-Per il seminativo il valore qui è 14.170 € per ettaro: circa il 30% in più della mediana delle regioni agrarie della provincia (10.900 €).
+Per il seminativo il valore qui è 16.000 € per ettaro: circa il 7% in più della mediana delle regioni agrarie della provincia (15.000 €).
 
 ## Cosa significano questi numeri
 

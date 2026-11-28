@@ -59,7 +59,12 @@ Il CREA ha raccolto per il 2024 queste quotazioni, in euro per ettaro:
 
 ## Per tipo di terreno in Emilia-Romagna
 
+- [Boschi in Emilia-Romagna](/guide/vendere-bosco-emilia-romagna)
+- [Frutteti in Emilia-Romagna](/guide/vendere-frutteto-emilia-romagna)
+- [Oliveti in Emilia-Romagna](/guide/vendere-oliveto-emilia-romagna)
+- [Prati e pascoli in Emilia-Romagna](/guide/vendere-prato-o-pascolo-emilia-romagna)
 - [Seminativi in Emilia-Romagna](/guide/vendere-seminativo-emilia-romagna)
+- [Terreni orticoli in Emilia-Romagna](/guide/vendere-terreno-orticolo-emilia-romagna)
 - [Vigneti in Emilia-Romagna](/guide/vendere-vigneto-emilia-romagna)
 
 ## Valori agricoli medi per provincia in Emilia-Romagna

@@ -1,6 +1,6 @@
 ---
-titolo: 'Valori agricoli medi Latina, regione agraria n. 6 (Aprilia-cisterna-latina-pontinia-sabaudia): prezzi per ettaro 2006'
-descrizione: 'Valori agricoli medi 2006 della regione agraria n. 6 (Aprilia-cisterna-latina-pontinia-sabaudia) in provincia di Latina (Aprilia, Cisterna di Latina, Latina…): 18 colture, in euro per ettaro.'
+titolo: 'Valori agricoli medi Latina, regione agraria n. 6 (Aprilia-cisterna-latina-pontinia-sabaudia): prezzi per ettaro 2026'
+descrizione: 'Valori agricoli medi 2026 della regione agraria n. 6 (Aprilia-cisterna-latina-pontinia-sabaudia) in provincia di Latina (Aprilia, Cisterna di Latina, Latina…): 19 colture, in euro per ettaro.'
 madre: latina
 luogo: Latina
 breve: in provincia di Latina
@@ -8,15 +8,17 @@ tema: ''
 dati:
   Provincia: Latina
   Regione agraria: n. 6, Aprilia-cisterna-latina-pontinia-sabaudia
-  Annualità: '2006'
+  Annualità: '2026'
   Comuni: '5'
-  Seminativo: 14.170 €/ha
+  Seminativo: 25.000 €/ha
 faq:
 - d: Quanto vale un ettaro di seminativo nella regione agraria n. 6 (Aprilia-cisterna-latina-pontinia-sabaudia) di Latina?
-  r: Il valore agricolo medio 2006 è 14.170 € per ettaro.
+  r: Il valore agricolo medio 2026 è 25.000 € per ettaro.
 - d: Quali comuni fanno parte della regione agraria n. 6 (Aprilia-cisterna-latina-pontinia-sabaudia) di Latina?
   r: Aprilia, Cisterna di Latina, Latina, Pontinia, Sabaudia.
 fonti:
+- nome: Regione Lazio, Commissione provinciale espropri, VAM 2026 provincia di Latina
+  url: https://regione.lazio.it/sites/default/files/2026-03/VAM_2026_LT.pdf
 - nome: Agenzia delle Entrate, valori agricoli medi
   url: https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/valori-agricoli-medi
 - nome: CREA, Indagine sul mercato fondiario in Italia, Rapporto 2024
@@ -25,34 +27,35 @@ pubblicato: '2026-11-28'
 aggiornato: '2026-11-28'
 ---
 
-# Valori agricoli medi 2006: regione agraria n. 6 (Aprilia-cisterna-latina-pontinia-sabaudia), provincia di Latina
+# Valori agricoli medi 2026: regione agraria n. 6 (Aprilia-cisterna-latina-pontinia-sabaudia), provincia di Latina
 
-**La regione agraria n. 6 (Aprilia-cisterna-latina-pontinia-sabaudia) della provincia di Latina comprende 5 comuni: Aprilia, Cisterna di Latina, Latina, Pontinia, Sabaudia. Per l’annualità 2006 la commissione provinciale ha fissato valori per 18 tipi di coltura, dai 6.540 € per ettaro di bosco misto ai 28.340 € di orto irriguo.**
+**La regione agraria n. 6 (Aprilia-cisterna-latina-pontinia-sabaudia) della provincia di Latina comprende 5 comuni: Aprilia, Cisterna di Latina, Latina, Pontinia, Sabaudia. Per l’annualità 2026 la commissione provinciale ha fissato valori per 19 tipi di coltura, dai 7.195 € per ettaro di bosco misto ai 42.000 € di frutteto.**
 
 ## I valori per coltura
 
 | Coltura | Valore agricolo medio (€/ha) |
 |---|---|
-| Orto irriguo | 28.340 € |
-| Vigneto | 28.340 € |
-| Frutteto | 27.250 € |
-| Seminativo irriguo | 23.980 € |
-| Seminativo arborato irriguo | 22.890 € |
-| Uliveto | 14.715 € |
-| Seminativo | 14.170 € |
-| Seminativo arborato | 14.170 € |
-| Canneto | 10.900 € |
-| Pascolo | 10.355 € |
-| Incolto produttivo | 9.265 € |
-| Pascolo cespugliato | 9.265 € |
-| Prato arborato | 9.265 € |
-| Prato | 8.720 € |
-| Pascolo arborato | 8.175 € |
-| Bosco ceduo | 6.540 € |
-| Bosco d’alto fusto | 6.540 € |
-| Bosco misto | 6.540 € |
+| Frutteto | 42.000 € |
+| Vigneto | 38.000 € |
+| Orto irriguo | 35.000 € |
+| Orto | 30.000 € |
+| Uliveto | 30.000 € |
+| Seminativo irriguo | 26.370 € |
+| Sem.arb. irriguo | 25.180 € |
+| Seminativo | 25.000 € |
+| Seminativo arborato | 15.590 € |
+| Canneto | 11.990 € |
+| Pascolo | 10.500 € |
+| Prato arborato | 10.195 € |
+| Pascolo cespugliato | 10.195 € |
+| Incolto produttivo | 10.195 € |
+| Prato | 9.100 € |
+| Pascolo arborato | 8.995 € |
+| Bosco d'alto fusto | 7.195 € |
+| Bosco ceduo | 7.195 € |
+| Bosco misto | 7.195 € |
 
-Fonte: Agenzia delle Entrate, Ufficio provinciale di Latina, valori agricoli medi annualità 2006.
+Fonte: Regione Lazio, Commissione provinciale espropri, valori agricoli medi 2026.
 
 ## Comuni della regione agraria n. 6 (Aprilia-cisterna-latina-pontinia-sabaudia)
 
@@ -60,7 +63,7 @@ Aprilia, Cisterna di Latina, Latina, Pontinia, Sabaudia.
 
 ## Il confronto in provincia
 
-Per il seminativo il valore qui è 14.170 € per ettaro: circa il 30% in più della mediana delle regioni agrarie della provincia (10.900 €).
+Per il seminativo il valore qui è 25.000 € per ettaro: circa il 67% in più della mediana delle regioni agrarie della provincia (15.000 €).
 
 ## Cosa significano questi numeri
 

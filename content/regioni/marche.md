@@ -56,7 +56,10 @@ Ecco i valori per coltura e zona che il CREA ha rilevato nel 2024:
 
 ## Per tipo di terreno nelle Marche
 
+- [Boschi nelle Marche](/guide/vendere-bosco-marche)
+- [Frutteti nelle Marche](/guide/vendere-frutteto-marche)
 - [Terreni orticoli nelle Marche](/guide/vendere-terreno-orticolo-marche)
+- [Vigneti nelle Marche](/guide/vendere-vigneto-marche)
 
 ## Valori agricoli medi per provincia nelle Marche
 

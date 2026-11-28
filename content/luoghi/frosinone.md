@@ -1,17 +1,19 @@
 ---
-titolo: 'Valori agricoli medi provincia di Frosinone 2022: tabella per regione agraria'
-descrizione: 'Valori agricoli medi 2022 della provincia di Frosinone: 10 regioni agrarie, seminativo, vigneto, uliveto, prato e bosco in euro per ettaro, con i comuni di ciascuna.'
+titolo: 'Valori agricoli medi provincia di Frosinone 2026: tabella per regione agraria'
+descrizione: 'Valori agricoli medi 2026 della provincia di Frosinone: 9 regioni agrarie, seminativo, vigneto, uliveto, prato e bosco in euro per ettaro, con i comuni di ciascuna.'
 luogo: Frosinone
 breve: in provincia di Frosinone
 dati:
   Provincia: Frosinone
-  Annualità: '2022'
-  Regioni agrarie: '10'
-  Seminativo, mediana: 9.150 €/ha
+  Annualità: '2026'
+  Regioni agrarie: '9'
+  Seminativo, mediana: 11.000 €/ha
 faq:
 - d: Dove trovo i valori agricoli medi della provincia di Frosinone?
-  r: 'Li pubblica l’Agenzia delle Entrate: qui trovi l’annualità 2022, regione agraria per regione agraria.'
+  r: 'Li pubblica l’Agenzia delle Entrate: qui trovi l’annualità 2026, regione agraria per regione agraria.'
 fonti:
+- nome: Regione Lazio, Commissione provinciale espropri, VAM 2026 provincia di Frosinone
+  url: https://regione.lazio.it/sites/default/files/2026-03/VAM-frosinone-2026.pdf
 - nome: Agenzia delle Entrate, valori agricoli medi
   url: https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/valori-agricoli-medi
 - nome: CREA, Indagine sul mercato fondiario in Italia, Rapporto 2024
@@ -20,9 +22,9 @@ pubblicato: '2026-11-28'
 aggiornato: '2026-11-28'
 ---
 
-# Valori agricoli medi in provincia di Frosinone (2022)
+# Valori agricoli medi in provincia di Frosinone (2026)
 
-**L’Agenzia delle Entrate pubblica per la provincia di Frosinone i valori agricoli medi dell’annualità 2022, divisi in 10 regioni agrarie. Il seminativo va da 7.700 € a 12.500 € per ettaro, con una mediana di 9.150 €.**
+**La Regione Lazio, Commissione provinciale espropri pubblica per la provincia di Frosinone i valori agricoli medi dell’annualità 2026, divisi in 9 regioni agrarie. Il seminativo va da 9.000 € a 14.600 € per ettaro, con una mediana di 11.000 €.**
 
 ## Regione agraria per regione agraria
 
@@ -30,16 +32,15 @@ Valori in euro per ettaro; il dettaglio di tutte le colture e dei comuni è nell
 
 | Regione agraria | Seminativo | Vigneto | Uliveto | Prato | Bosco |
 |---|---|---|---|---|---|
-| [n. 1](/valori-agricoli-medi/frosinone/regione-agraria-1) | 7.700 € | 19.200 € | 12.300 € | 7.800 € | 2.800 € |
-| [n. 2](/valori-agricoli-medi/frosinone/regione-agraria-2) | 10.000 € | 18.000 € | 13.000 € | 10.800 € | 2.900 € |
-| [n. 3](/valori-agricoli-medi/frosinone/regione-agraria-3) | 10.100 € | 13.900 € | 13.000 € | 9.200 € | 5.500 € |
-| [n. 4](/valori-agricoli-medi/frosinone/regione-agraria-4) | 8.900 € | 19.200 € | 14.200 € | – | 2.900 € |
-| [n. 5](/valori-agricoli-medi/frosinone/regione-agraria-5) | 8.300 € | 18.100 € | 13.900 € | 9.000 € | 2.700 € |
-| [n. 6](/valori-agricoli-medi/frosinone/regione-agraria-6) | 9.400 € | 16.900 € | 12.300 € | 9.200 € | 5.000 € |
-| [n. 7](/valori-agricoli-medi/frosinone/regione-agraria-7) | 8.900 € | 17.100 € | 13.500 € | – | 5.000 € |
-| [n. 8](/valori-agricoli-medi/frosinone/regione-agraria-8) | 8.300 € | 16.000 € | 11.500 € | 7.500 € | 5.000 € |
-| [n. 9](/valori-agricoli-medi/frosinone/regione-agraria-9) | 12.500 € | 19.900 € | 15.400 € | – | 3.700 € |
-| [n. 10](/valori-agricoli-medi/frosinone/regione-agraria-10) | 10.800 € | 18.700 € | 12.900 € | – | 3.000 € |
+| [n. 1](/valori-agricoli-medi/frosinone/regione-agraria-1) | 9.000 € | 22.300 € | 14.300 € | 9.100 € | 5.100 € |
+| [n. 2](/valori-agricoli-medi/frosinone/regione-agraria-2) | 11.600 € | 20.900 € | 15.200 € | 12.500 € | 4.800 € |
+| [n. 3](/valori-agricoli-medi/frosinone/regione-agraria-3) | 11.700 € | 16.100 € | 15.200 € | 10.800 € | 7.800 € |
+| [n. 4](/valori-agricoli-medi/frosinone/regione-agraria-4) | 9.700 € | 21.000 € | 16.100 € | 10.500 € | 4.300 € |
+| [n. 5](/valori-agricoli-medi/frosinone/regione-agraria-5) | 11.000 € | 19.700 € | 14.300 € | 10.800 € | 7.800 € |
+| [n. 6](/valori-agricoli-medi/frosinone/regione-agraria-6) | 10.400 € | 20.000 € | 15.800 € | – | 7.800 € |
+| [n. 7](/valori-agricoli-medi/frosinone/regione-agraria-7) | 9.700 € | 18.600 € | 13.400 € | 8.700 € | 7.800 € |
+| [n. 8](/valori-agricoli-medi/frosinone/regione-agraria-8) | 14.600 € | 23.200 € | 17.900 € | – | 8.400 € |
+| [n. 9](/valori-agricoli-medi/frosinone/regione-agraria-9) | 12.500 € | 21.700 € | 15.100 € | – | 5.500 € |
 
 ## Il mercato nel Lazio
 

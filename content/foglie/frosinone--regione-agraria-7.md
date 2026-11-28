@@ -1,6 +1,6 @@
 ---
-titolo: 'Valori agricoli medi Frosinone, regione agraria n. 7: prezzi per ettaro 2022'
-descrizione: 'Valori agricoli medi 2022 della regione agraria n. 7 in provincia di Frosinone (Arce, Arpino, Broccostella…): 16 colture, in euro per ettaro.'
+titolo: 'Valori agricoli medi Frosinone, regione agraria n. 7: prezzi per ettaro 2026'
+descrizione: 'Valori agricoli medi 2026 della regione agraria n. 7 in provincia di Frosinone (Arce, Arpino, Broccostella…): 17 colture, in euro per ettaro.'
 madre: frosinone
 luogo: Frosinone
 breve: in provincia di Frosinone
@@ -8,15 +8,17 @@ tema: ''
 dati:
   Provincia: Frosinone
   Regione agraria: n. 7
-  Annualità: '2022'
+  Annualità: '2026'
   Comuni: '15'
-  Seminativo: 8.900 €/ha
+  Seminativo: 9.700 €/ha
 faq:
 - d: Quanto vale un ettaro di seminativo nella regione agraria n. 7 di Frosinone?
-  r: Il valore agricolo medio 2022 è 8.900 € per ettaro.
+  r: Il valore agricolo medio 2026 è 9.700 € per ettaro.
 - d: Quali comuni fanno parte della regione agraria n. 7 di Frosinone?
   r: Arce, Arpino, Broccostella, Casalvieri, Castelliri, Colfelice, Falvaterra, Fontana Liri, Fontechiari, Isola del Liri, Posta Fibreno, Roccadarce, San Giovanni Incarico, Santopadre, Vicalvi.
 fonti:
+- nome: Regione Lazio, Commissione provinciale espropri, VAM 2026 provincia di Frosinone
+  url: https://regione.lazio.it/sites/default/files/2026-03/VAM-frosinone-2026.pdf
 - nome: Agenzia delle Entrate, valori agricoli medi
   url: https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/valori-agricoli-medi
 - nome: CREA, Indagine sul mercato fondiario in Italia, Rapporto 2024
@@ -25,32 +27,33 @@ pubblicato: '2026-11-28'
 aggiornato: '2026-11-28'
 ---
 
-# Valori agricoli medi 2022: regione agraria n. 7, provincia di Frosinone
+# Valori agricoli medi 2026: regione agraria n. 7, provincia di Frosinone
 
-**La regione agraria n. 7 della provincia di Frosinone comprende 15 comuni: Arce, Arpino, Broccostella, Casalvieri, Castelliri, Colfelice e altri. Per l’annualità 2022 la commissione provinciale ha fissato valori per 16 tipi di coltura, dai 2.100 € per ettaro di incolto promiscuo ai 28.700 € di orto irriguo.**
+**La regione agraria n. 7 della provincia di Frosinone comprende 15 comuni: Arce, Arpino, Broccostella, Casalvieri, Castelliri, Colfelice e altri. Per l’annualità 2026 la commissione provinciale ha fissato valori per 17 tipi di coltura, dai 2.700 € per ettaro di pascolo ai 28.200 € di orto irriguo.**
 
 ## I valori per coltura
 
 | Coltura | Valore agricolo medio (€/ha) |
 |---|---|
-| Orto irriguo | 28.700 € |
-| Orto | 27.600 € |
-| Seminativo arborato irriguo | 21.200 € |
-| Vigneto | 17.100 € |
-| Seminativo irriguo | 16.800 € |
-| Uliveto | 13.500 € |
-| Seminativo arborato | 11.400 € |
-| Seminativo | 8.900 € |
-| Castagneto da frutto | 7.800 € |
-| Bosco d’alto fusto | 6.700 € |
-| Bosco ceduo | 5.000 € |
-| Bosco misto | 4.500 € |
-| Pascolo arborato | 3.400 € |
-| Pascolo | 2.400 € |
-| Pascolo cespugliato | 2.400 € |
-| Incolto promiscuo | 2.100 € |
+| Orto irriguo | 28.200 € |
+| Sem.arb.irriguo | 26.900 € |
+| Seminativo irriguo | 24.100 € |
+| Orto | 23.400 € |
+| Vigneto | 18.600 € |
+| Frutteto | 16.300 € |
+| Canneto | 14.700 € |
+| Uliveto | 13.400 € |
+| Seminativo arborato | 11.700 € |
+| Seminativo | 9.700 € |
+| Castagneto da frutto | 8.800 € |
+| Prato | 8.700 € |
+| Bosco d'alto fusto | 7.800 € |
+| Bosco ceduo | 5.900 € |
+| Pascolo arborato | 3.700 € |
+| Pascolo cespugliato | 3.300 € |
+| Pascolo | 2.700 € |
 
-Fonte: Agenzia delle Entrate, Ufficio provinciale di Frosinone, valori agricoli medi annualità 2022.
+Fonte: Regione Lazio, Commissione provinciale espropri, valori agricoli medi 2026.
 
 ## Dove vale questa tabella
 
@@ -58,7 +61,7 @@ Arce, Arpino, Broccostella, Casalvieri, Castelliri, Colfelice, Falvaterra, Fonta
 
 ## Frosinone: il confronto
 
-Per il seminativo il valore qui è 8.900 € per ettaro: circa il 3% in meno della mediana delle regioni agrarie della provincia (9.150 €).
+Per il seminativo il valore qui è 9.700 € per ettaro: circa il 12% in meno della mediana delle regioni agrarie della provincia (11.000 €).
 
 ## Valore agricolo medio e prezzo di mercato
 

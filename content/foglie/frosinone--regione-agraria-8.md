@@ -1,6 +1,6 @@
 ---
-titolo: 'Valori agricoli medi Frosinone, regione agraria n. 8: prezzi per ettaro 2022'
-descrizione: 'Valori agricoli medi 2022 della regione agraria n. 8 in provincia di Frosinone (Amaseno, Castro dei Volsci, Giuliano di Roma…): 17 colture, in euro per ettaro.'
+titolo: 'Valori agricoli medi Frosinone, regione agraria n. 8: prezzi per ettaro 2026'
+descrizione: 'Valori agricoli medi 2026 della regione agraria n. 8 in provincia di Frosinone (Amaseno, Castro dei Volsci, Giuliano di Roma…): 15 colture, in euro per ettaro.'
 madre: frosinone
 luogo: Frosinone
 breve: in provincia di Frosinone
@@ -8,15 +8,17 @@ tema: ''
 dati:
   Provincia: Frosinone
   Regione agraria: n. 8
-  Annualità: '2022'
+  Annualità: '2026'
   Comuni: '7'
-  Seminativo: 8.300 €/ha
+  Seminativo: 14.600 €/ha
 faq:
 - d: Quanto vale un ettaro di seminativo nella regione agraria n. 8 di Frosinone?
-  r: Il valore agricolo medio 2022 è 8.300 € per ettaro.
+  r: Il valore agricolo medio 2026 è 14.600 € per ettaro.
 - d: Quali comuni fanno parte della regione agraria n. 8 di Frosinone?
   r: Amaseno, Castro dei Volsci, Giuliano di Roma, Pastena, Pico, Villa Santo Stefano, Vallecorsa.
 fonti:
+- nome: Regione Lazio, Commissione provinciale espropri, VAM 2026 provincia di Frosinone
+  url: https://regione.lazio.it/sites/default/files/2026-03/VAM-frosinone-2026.pdf
 - nome: Agenzia delle Entrate, valori agricoli medi
   url: https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/valori-agricoli-medi
 - nome: CREA, Indagine sul mercato fondiario in Italia, Rapporto 2024
@@ -25,33 +27,31 @@ pubblicato: '2026-11-28'
 aggiornato: '2026-11-28'
 ---
 
-# Valori agricoli medi 2022: regione agraria n. 8, provincia di Frosinone
+# Valori agricoli medi 2026: regione agraria n. 8, provincia di Frosinone
 
-**La regione agraria n. 8 della provincia di Frosinone comprende 7 comuni: Amaseno, Castro dei Volsci, Giuliano di Roma, Pastena, Pico, Villa Santo Stefano e altri. Per l’annualità 2022 la commissione provinciale ha fissato valori per 17 tipi di coltura, dai 2.400 € per ettaro di pascolo ai 24.200 € di orto irriguo.**
+**La regione agraria n. 8 della provincia di Frosinone comprende 7 comuni: Amaseno, Castro dei Volsci, Giuliano di Roma, Pastena, Pico, Villa Santo Stefano e altri. Per l’annualità 2026 la commissione provinciale ha fissato valori per 15 tipi di coltura, dai 2.500 € per ettaro di incolto promiscuo ai 32.500 € di orto irriguo.**
 
 ## Valore agricolo medio per ettaro
 
 | Coltura | Valore agricolo medio (€/ha) |
 |---|---|
-| Orto irriguo | 24.200 € |
-| Seminativo arborato irriguo | 23.100 € |
-| Seminativo irriguo | 20.700 € |
-| Orto | 20.100 € |
-| Vigneto | 16.000 € |
-| Frutteto | 14.000 € |
-| Canneto | 12.600 € |
-| Uliveto | 11.500 € |
-| Seminativo arborato | 10.100 € |
-| Seminativo | 8.300 € |
-| Castagneto da frutto | 7.600 € |
-| Prato | 7.500 € |
-| Bosco d’alto fusto | 6.700 € |
-| Bosco ceduo | 5.000 € |
-| Pascolo arborato | 3.200 € |
-| Pascolo cespugliato | 2.900 € |
-| Pascolo | 2.400 € |
+| Orto irriguo | 32.500 € |
+| Orto | 31.400 € |
+| Seminativo irriguo | 26.100 € |
+| Frutteto | 24.900 € |
+| Vigneto | 23.200 € |
+| Sem.arb.irriguo | 20.800 € |
+| Uliveto | 17.900 € |
+| Seminativo arborato | 15.100 € |
+| Seminativo | 14.600 € |
+| Bosco d'alto fusto | 8.400 € |
+| Bosco misto | 5.900 € |
+| Bosco ceduo | 4.300 € |
+| Pascolo | 2.600 € |
+| Pascolo cespugliato | 2.600 € |
+| Incolto promiscuo | 2.500 € |
 
-Fonte: Agenzia delle Entrate, Ufficio provinciale di Frosinone, valori agricoli medi annualità 2022.
+Fonte: Regione Lazio, Commissione provinciale espropri, valori agricoli medi 2026.
 
 ## Dove vale questa tabella
 
@@ -59,7 +59,7 @@ Amaseno, Castro dei Volsci, Giuliano di Roma, Pastena, Pico, Villa Santo Stefano
 
 ## Rispetto al resto della provincia
 
-Per il seminativo il valore qui è 8.300 € per ettaro: circa il 9% in meno della mediana delle regioni agrarie della provincia (9.150 €).
+Per il seminativo il valore qui è 14.600 € per ettaro: circa il 33% in più della mediana delle regioni agrarie della provincia (11.000 €).
 
 ## Valore agricolo medio e prezzo di mercato
 

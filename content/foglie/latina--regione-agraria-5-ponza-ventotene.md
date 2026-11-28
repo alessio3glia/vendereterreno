@@ -1,6 +1,6 @@
 ---
-titolo: 'Valori agricoli medi Latina, regione agraria n. 5 (Ponza-ventotene): prezzi per ettaro 2006'
-descrizione: 'Valori agricoli medi 2006 della regione agraria n. 5 (Ponza-ventotene) in provincia di Latina (Ponza, Ventotene): 6 colture, in euro per ettaro.'
+titolo: 'Valori agricoli medi Latina, regione agraria n. 5 (Ponza-ventotene): prezzi per ettaro 2026'
+descrizione: 'Valori agricoli medi 2026 della regione agraria n. 5 (Ponza-ventotene) in provincia di Latina (Ponza, Ventotene): 6 colture, in euro per ettaro.'
 madre: latina
 luogo: Latina
 breve: in provincia di Latina
@@ -8,15 +8,17 @@ tema: ''
 dati:
   Provincia: Latina
   Regione agraria: n. 5, Ponza-ventotene
-  Annualità: '2006'
+  Annualità: '2026'
   Comuni: '2'
-  Seminativo: 8.175 €/ha
+  Seminativo: 10.000 €/ha
 faq:
 - d: Quanto vale un ettaro di seminativo nella regione agraria n. 5 (Ponza-ventotene) di Latina?
-  r: Il valore agricolo medio 2006 è 8.175 € per ettaro.
+  r: Il valore agricolo medio 2026 è 10.000 € per ettaro.
 - d: Quali comuni fanno parte della regione agraria n. 5 (Ponza-ventotene) di Latina?
   r: Ponza, Ventotene.
 fonti:
+- nome: Regione Lazio, Commissione provinciale espropri, VAM 2026 provincia di Latina
+  url: https://regione.lazio.it/sites/default/files/2026-03/VAM_2026_LT.pdf
 - nome: Agenzia delle Entrate, valori agricoli medi
   url: https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/valori-agricoli-medi
 - nome: CREA, Indagine sul mercato fondiario in Italia, Rapporto 2024
@@ -25,22 +27,22 @@ pubblicato: '2026-11-28'
 aggiornato: '2026-11-28'
 ---
 
-# Valori agricoli medi 2006: regione agraria n. 5 (Ponza-ventotene), provincia di Latina
+# Valori agricoli medi 2026: regione agraria n. 5 (Ponza-ventotene), provincia di Latina
 
-**La regione agraria n. 5 (Ponza-ventotene) della provincia di Latina comprende 2 comuni: Ponza, Ventotene. Per l’annualità 2006 la commissione provinciale ha fissato valori per 6 tipi di coltura, dai 2.725 € per ettaro di incolto produttivo ai 23.980 € di orto irriguo.**
+**La regione agraria n. 5 (Ponza-ventotene) della provincia di Latina comprende 2 comuni: Ponza, Ventotene. Per l’annualità 2026 la commissione provinciale ha fissato valori per 6 tipi di coltura, dai 3.000 € per ettaro di incolto produttivo ai 30.000 € di orto irriguo.**
 
 ## Le colture della regione agraria n. 5 (Ponza-ventotene)
 
 | Coltura | Valore agricolo medio (€/ha) |
 |---|---|
-| Orto irriguo | 23.980 € |
-| Vigneto | 23.980 € |
-| Frutteto | 19.620 € |
-| Seminativo | 8.175 € |
-| Bosco ceduo | 4.360 € |
-| Incolto produttivo | 2.725 € |
+| Orto irriguo | 30.000 € |
+| Vigneto | 30.000 € |
+| Frutteto | 25.000 € |
+| Seminativo | 10.000 € |
+| Bosco ceduo | 4.800 € |
+| Incolto produttivo | 3.000 € |
 
-Fonte: Agenzia delle Entrate, Ufficio provinciale di Latina, valori agricoli medi annualità 2006.
+Fonte: Regione Lazio, Commissione provinciale espropri, valori agricoli medi 2026.
 
 ## Comuni della regione agraria n. 5 (Ponza-ventotene)
 
@@ -48,7 +50,7 @@ Ponza, Ventotene.
 
 ## Rispetto al resto della provincia
 
-Per il seminativo il valore qui è 8.175 € per ettaro: circa il 25% in meno della mediana delle regioni agrarie della provincia (10.900 €).
+Per il seminativo il valore qui è 10.000 € per ettaro: circa il 33% in meno della mediana delle regioni agrarie della provincia (15.000 €).
 
 ## Un riferimento, non il prezzo
 

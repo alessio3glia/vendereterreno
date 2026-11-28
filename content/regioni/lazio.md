@@ -50,13 +50,23 @@ Il CREA ha raccolto per il 2024 queste quotazioni, in euro per ettaro:
 | Maccarese (Roma) | ortive irrigue | circa 110.000 |
 | Castelli Romani | vigneti | circa 75.000, casi sporadici |
 
+## Per tipo di terreno nel Lazio
+
+- [Boschi nel Lazio](/guide/vendere-bosco-lazio)
+- [Frutteti nel Lazio](/guide/vendere-frutteto-lazio)
+- [Oliveti nel Lazio](/guide/vendere-oliveto-lazio)
+- [Prati e pascoli nel Lazio](/guide/vendere-prato-o-pascolo-lazio)
+- [Terreni orticoli nel Lazio](/guide/vendere-terreno-orticolo-lazio)
+
 ## Valori agricoli medi per provincia nel Lazio
 
 Le tabelle dell’Agenzia delle Entrate, regione agraria per regione agraria:
 
-- [Frosinone (2022)](/valori-agricoli-medi/frosinone)
-- [Latina (2006)](/valori-agricoli-medi/latina)
-- [Roma (2022)](/valori-agricoli-medi/roma)
+- [Frosinone (2026)](/valori-agricoli-medi/frosinone)
+- [Latina (2026)](/valori-agricoli-medi/latina)
+- [Rieti (2025)](/valori-agricoli-medi/rieti)
+- [Roma (2026)](/valori-agricoli-medi/roma)
+- [Viterbo (2026)](/valori-agricoli-medi/viterbo)
 
 ## I passaggi della vendita
 

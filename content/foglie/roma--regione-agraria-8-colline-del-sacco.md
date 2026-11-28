@@ -1,6 +1,6 @@
 ---
-titolo: 'Valori agricoli medi Roma, regione agraria n. 8 (Colline del Sacco): prezzi per ettaro 2022'
-descrizione: 'Valori agricoli medi 2022 della regione agraria n. 8 (Colline del Sacco) in provincia di Roma (Artena, Bellegra, Cave…): 15 colture, in euro per ettaro.'
+titolo: 'Valori agricoli medi Roma, regione agraria n. 8 (Colline del Sacco): prezzi per ettaro 2026'
+descrizione: 'Valori agricoli medi 2026 della regione agraria n. 8 (Colline del Sacco) in provincia di Roma (Artena, Bellegra, Cave…): 15 colture, in euro per ettaro.'
 madre: roma
 luogo: Roma
 breve: in provincia di Roma
@@ -8,15 +8,17 @@ tema: ''
 dati:
   Provincia: Roma
   Regione agraria: n. 8, Colline del Sacco
-  Annualità: '2022'
+  Annualità: '2026'
   Comuni: '10'
   Seminativo: 21.800 €/ha
 faq:
 - d: Quanto vale un ettaro di seminativo nella regione agraria n. 8 (Colline del Sacco) di Roma?
-  r: Il valore agricolo medio 2022 è 21.800 € per ettaro.
+  r: Il valore agricolo medio 2026 è 21.800 € per ettaro.
 - d: Quali comuni fanno parte della regione agraria n. 8 (Colline del Sacco) di Roma?
   r: Artena, Bellegra, Cave, Colleferro, Genazzano, Olevano Romano, Pisoniano, Rocca di Cave, San Vito Romano, Valmontone.
 fonti:
+- nome: Regione Lazio, Commissione provinciale espropri, VAM 2026 provincia di Roma
+  url: https://regione.lazio.it/sites/default/files/2026-01/VAM-Roma-2026.pdf
 - nome: Agenzia delle Entrate, valori agricoli medi
   url: https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/valori-agricoli-medi
 - nome: CREA, Indagine sul mercato fondiario in Italia, Rapporto 2024
@@ -25,9 +27,9 @@ pubblicato: '2026-11-28'
 aggiornato: '2026-11-28'
 ---
 
-# Valori agricoli medi 2022: regione agraria n. 8 (Colline del Sacco), provincia di Roma
+# Valori agricoli medi 2026: regione agraria n. 8 (Colline del Sacco), provincia di Roma
 
-**La regione agraria n. 8 (Colline del Sacco) della provincia di Roma comprende 10 comuni: Artena, Bellegra, Cave, Colleferro, Genazzano, Olevano Romano e altri. Per l’annualità 2022 la commissione provinciale ha fissato valori per 15 tipi di coltura, dai 1.900 € per ettaro di incolto produttivo ai 35.100 € di orto irriguo.**
+**La regione agraria n. 8 (Colline del Sacco) della provincia di Roma comprende 10 comuni: Artena, Bellegra, Cave, Colleferro, Genazzano, Olevano Romano e altri. Per l’annualità 2026 la commissione provinciale ha fissato valori per 15 tipi di coltura, dai 1.900 € per ettaro di incolto prod. ai 35.100 € di orto irriguo.**
 
 ## Le colture della regione agraria n. 8 (Colline del Sacco)
 
@@ -41,15 +43,15 @@ aggiornato: '2026-11-28'
 | Seminativo | 21.800 € |
 | Prato | 19.900 € |
 | Castagneto | 18.000 € |
-| Bosco d’alto fusto | 7.600 € |
+| Bosco a. fus. | 7.600 € |
 | Bosco ceduo | 6.600 € |
 | Pascolo | 4.800 € |
-| Pascolo arborato | 4.800 € |
-| Pascolo cespugliato | 4.800 € |
+| Pascolo arb. | 4.800 € |
+| Pascolo ces. | 4.800 € |
 | Canneto | 4.000 € |
-| Incolto produttivo | 1.900 € |
+| Incolto prod. | 1.900 € |
 
-Fonte: Agenzia delle Entrate, Ufficio provinciale di Roma, valori agricoli medi annualità 2022.
+Fonte: Regione Lazio, Commissione provinciale espropri, valori agricoli medi 2026.
 
 ## I comuni
 

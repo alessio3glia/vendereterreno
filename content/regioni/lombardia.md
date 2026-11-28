@@ -48,6 +48,14 @@ Il CREA ha raccolto per il 2024 queste quotazioni, in euro per ettaro:
 | Lombardia | prezzo medio della terra (SAU e boschi) | circa 44.900 |
 | Lombardia | offerte per impianti agrivoltaici, legate alle autorizzazioni | fino a 110.000 |
 
+## Per tipo di terreno in Lombardia
+
+- [Boschi in Lombardia](/guide/vendere-bosco-lombardia)
+- [Frutteti in Lombardia](/guide/vendere-frutteto-lombardia)
+- [Oliveti in Lombardia](/guide/vendere-oliveto-lombardia)
+- [Prati e pascoli in Lombardia](/guide/vendere-prato-o-pascolo-lombardia)
+- [Terreni orticoli in Lombardia](/guide/vendere-terreno-orticolo-lombardia)
+
 ## Valori agricoli medi per provincia in Lombardia
 
 Le tabelle dell’Agenzia delle Entrate, regione agraria per regione agraria:

@@ -1,6 +1,6 @@
 ---
 titolo: 'Vendere un frutteto in Trentino-Alto Adige: prezzi per ettaro 2024 zona per zona'
-descrizione: 'Quanto valgono i frutteti in Trentino-Alto Adige: 5 quotazioni per zona rilevate dal CREA nel 2024, cosa fa salire il prezzo e i passaggi per vendere.'
+descrizione: 'Quanto valgono i frutteti in Trentino-Alto Adige: 5 quotazioni per zona rilevate dal CREA nel 2024, i valori agricoli medi delle province e i passaggi per vendere.'
 tema: tipi
 breve: Frutteti in Trentino-Alto Adige
 dati:
@@ -16,6 +16,8 @@ fonti:
   url: https://www.crea.gov.it/documents/68457/0/CREA-PB+-+Rapporto+PR+2024.pdf/27ada155-40fc-c33e-316e-8079673c2743?t=1761913560930
 - nome: CREA, pagina dell’Indagine sul mercato fondiario
   url: https://www.crea.gov.it/web/politiche-e-bioeconomia/-/indagine-mercato-fondiario
+- nome: Agenzia delle Entrate, valori agricoli medi
+  url: https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/valori-agricoli-medi
 pubblicato: '2026-11-28'
 aggiornato: '2026-11-28'
 ---
@@ -35,6 +37,8 @@ aggiornato: '2026-11-28'
 | Val d’Adige di Merano | frutteti | intorno a 450.000 |
 
 Le quotazioni più alte riguardano Villa d’Anaunia (frutteti irrigui, fino a circa 600.000 €/ha), le più basse Val d’Adige (Trentino) (terreni con impianto frutticolo, media 250.000 €/ha): anche dentro la stessa regione la zona conta quanto la coltura.
+
+
 
 Dati CREA 2024 da indagine presso operatori locali: un riferimento, non un listino.
 

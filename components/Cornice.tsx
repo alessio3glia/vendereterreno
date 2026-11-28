@@ -83,6 +83,7 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
               { href: '/guide/quanto-vale-un-terreno-agricolo', nome: 'Quanto vale' },
               { href: '/guide/prelazione-agraria', nome: 'Prelazione agraria' },
               { href: '/guide/tasse-vendita-terreno-agricolo', nome: 'Tasse' },
+              { href: '/calcolo-imposte-terreno', nome: 'Calcolo imposte' },
               ...(haLuoghi ? [{ href: `/${C.luoghi.base}`, nome: 'Valori agricoli medi' }] : []),
             ]}
           />

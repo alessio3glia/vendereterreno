@@ -88,7 +88,7 @@ def foglia(sigla, p, ps, r, mediana_sem):
              + (f', dai {eur(vals[-1][1])} per ettaro di {vals[-1][0].lower().replace("`", "’")} ai {eur(vals[0][1])} di {vals[0][0].lower().replace("`", "’")}.**' if len(vals) > 1 else '.**'),
              v('## I valori per coltura', '## Valore agricolo medio per ettaro', f'## Le colture della {titolo_ra}'),
              '| Coltura | Valore agricolo medio (€/ha) |\n|---|---|\n' + '\n'.join(f'| {c.capitalize().replace("`", "’")} | {eur(x)} |' for c, x in vals),
-             f'Fonte: Agenzia delle Entrate, Ufficio provinciale di {prov}, valori agricoli medi annualità {p["anno"]}.']
+             (f'Fonte: {p["fonte"]}, valori agricoli medi {p["anno"]}.' if p.get('fonte') else f'Fonte: Agenzia delle Entrate, Ufficio provinciale di {prov}, valori agricoli medi annualità {p["anno"]}.')]
     if com:
         corpo += [v('## I comuni', f'## Comuni della {titolo_ra}', '## Dove vale questa tabella'), ', '.join(com) + '.']
     if sem and mediana_sem:
@@ -108,7 +108,7 @@ def foglia(sigla, p, ps, r, mediana_sem):
     if com:
         faq.append({'d': f'Quali comuni fanno parte della {titolo_ra} {DI(prov)}?', 'r': ', '.join(com) + '.'})
     meta = dict(titolo=f'Valori agricoli medi {prov}, {titolo_ra}: prezzi per ettaro {p["anno"]}', descrizione=f'Valori agricoli medi {p["anno"]} della {titolo_ra} in provincia {DI(prov)}' + (f' ({", ".join(com[:3])}{"…" if len(com) > 3 else ""})' if com else '') + f': {len(vals)} colture, in euro per ettaro.',
-                madre=ps, luogo=prov, breve=f'in provincia {DI(prov)}', tema='', dati=dati, faq=faq, fonti=fonti('ade_vam', 'crea'))
+                madre=ps, luogo=prov, breve=f'in provincia {DI(prov)}', tema='', dati=dati, faq=faq, fonti=([{'nome': f'{p["fonte"]}, VAM {p["anno"]} provincia {DI(prov)}', 'url': p['url']}] if p.get('url') else []) + fonti('ade_vam', 'crea'))
     scrivi('foglie', f'{ps}--{ra_slug(r)}', meta, '\n\n'.join(corpo))
 
 def provincia(sigla, p):
@@ -127,7 +127,7 @@ def provincia(sigla, p):
         nm = nome_ra(r)
         righe.append(f'| [n. {r["n"]}{" – " + nm if nm else ""}](/valori-agricoli-medi/{ps}/{ra_slug(r)}) | ' + ' | '.join(eur(s[k]) if k in s else '–' for k in ('Seminativo', 'Vigneto', 'Uliveto', 'Prato', 'Bosco')) + ' |')
     corpo = [f'# Valori agricoli medi in provincia {DI(prov)} ({p["anno"]})',
-             f'**L’Agenzia delle Entrate pubblica per la provincia {DI(prov)} i valori agricoli medi dell’annualità {p["anno"]}, divisi in {len(ras)} regioni agrarie.' + (f' Il seminativo va da {eur(min(sems_ok))} a {eur(max(sems_ok))} per ettaro, con una mediana di {eur(med)}.**' if len(sems_ok) > 1 else '**'),
+             f'**{"La " + p["fonte"] if p.get("fonte") else "L’Agenzia delle Entrate"} pubblica per la provincia {DI(prov)} i valori agricoli medi dell’annualità {p["anno"]}, divisi in {len(ras)} regioni agrarie.' + (f' Il seminativo va da {eur(min(sems_ok))} a {eur(max(sems_ok))} per ettaro, con una mediana di {eur(med)}.**' if len(sems_ok) > 1 else '**'),
              '## Regione agraria per regione agraria', 'Valori in euro per ettaro; il dettaglio di tutte le colture e dei comuni è nella pagina di ogni regione agraria.',
              '| Regione agraria | Seminativo | Vigneto | Uliveto | Prato | Bosco |\n|---|---|---|---|---|---|\n' + '\n'.join(righe)]
     if rs:
@@ -136,7 +136,7 @@ def provincia(sigla, p):
     meta = dict(titolo=f'Valori agricoli medi provincia {DI(prov)} {p["anno"]}: tabella per regione agraria', descrizione=f'Valori agricoli medi {p["anno"]} della provincia {DI(prov)}: {len(ras)} regioni agrarie, seminativo, vigneto, uliveto, prato e bosco in euro per ettaro, con i comuni di ciascuna.',
                 luogo=prov, breve=f'in provincia {DI(prov)}', dati={'Provincia': prov, 'Annualità': str(p['anno']), 'Regioni agrarie': str(len(ras))} | ({'Seminativo, mediana': f'{eur(med)}/ha'} if med else {}),
                 faq=[{'d': f'Dove trovo i valori agricoli medi della provincia {DI(prov)}?', 'r': f'Li pubblica l’Agenzia delle Entrate: qui trovi l’annualità {p["anno"]}, regione agraria per regione agraria.'}],
-                fonti=fonti('ade_vam', 'crea'))
+                fonti=([{'nome': f'{p["fonte"]}, VAM {p["anno"]} provincia {DI(prov)}', 'url': p['url']}] if p.get('url') else []) + fonti('ade_vam', 'crea'))
     scrivi('luoghi', ps, meta, '\n\n'.join(corpo))
     return len(ras)
 

@@ -1,6 +1,6 @@
 ---
 titolo: 'Vendere un seminativo in Sardegna: prezzi per ettaro 2024 zona per zona'
-descrizione: 'Quanto valgono i seminativi in Sardegna: 4 quotazioni per zona rilevate dal CREA nel 2024, cosa fa salire il prezzo e i passaggi per vendere.'
+descrizione: 'Quanto valgono i seminativi in Sardegna: 4 quotazioni per zona rilevate dal CREA nel 2024, i valori agricoli medi delle province e i passaggi per vendere.'
 tema: tipi
 breve: Seminativi in Sardegna
 dati:
@@ -16,6 +16,8 @@ fonti:
   url: https://www.crea.gov.it/documents/68457/0/CREA-PB+-+Rapporto+PR+2024.pdf/27ada155-40fc-c33e-316e-8079673c2743?t=1761913560930
 - nome: CREA, pagina dell’Indagine sul mercato fondiario
   url: https://www.crea.gov.it/web/politiche-e-bioeconomia/-/indagine-mercato-fondiario
+- nome: Agenzia delle Entrate, valori agricoli medi
+  url: https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/valori-agricoli-medi
 pubblicato: '2026-11-28'
 aggiornato: '2026-11-28'
 ---
@@ -34,6 +36,8 @@ aggiornato: '2026-11-28'
 | Pianura di Sassari | seminativi non irrigui | fino a 12.000 |
 
 Le quotazioni più alte riguardano Sardegna (seminativi irrigui, media 19.000, fino a 23.000 €/ha), le più basse Sardegna (seminativi non irrigui, media 9.000 €/ha): anche dentro la stessa regione la zona conta quanto la coltura.
+
+
 
 Fonte: CREA, Indagine sul mercato fondiario, Rapporto 2024. Sono quotazioni riferite da operatori del mercato locale, non prezzi garantiti.
 

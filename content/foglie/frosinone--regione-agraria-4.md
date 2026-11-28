@@ -1,6 +1,6 @@
 ---
-titolo: 'Valori agricoli medi Frosinone, regione agraria n. 4: prezzi per ettaro 2022'
-descrizione: 'Valori agricoli medi 2022 della regione agraria n. 4 in provincia di Frosinone (Villa Latina, Atina, Belmonte Castello…): 14 colture, in euro per ettaro.'
+titolo: 'Valori agricoli medi Frosinone, regione agraria n. 4: prezzi per ettaro 2026'
+descrizione: 'Valori agricoli medi 2026 della regione agraria n. 4 in provincia di Frosinone (Villa Latina, Atina, Belmonte Castello…): 15 colture, in euro per ettaro.'
 madre: frosinone
 luogo: Frosinone
 breve: in provincia di Frosinone
@@ -8,15 +8,17 @@ tema: ''
 dati:
   Provincia: Frosinone
   Regione agraria: n. 4
-  Annualità: '2022'
+  Annualità: '2026'
   Comuni: '6'
-  Seminativo: 8.900 €/ha
+  Seminativo: 9.700 €/ha
 faq:
 - d: Quanto vale un ettaro di seminativo nella regione agraria n. 4 di Frosinone?
-  r: Il valore agricolo medio 2022 è 8.900 € per ettaro.
+  r: Il valore agricolo medio 2026 è 9.700 € per ettaro.
 - d: Quali comuni fanno parte della regione agraria n. 4 di Frosinone?
   r: Villa Latina, Atina, Belmonte Castello, Casalattico, Colle San Magno, Terelle.
 fonti:
+- nome: Regione Lazio, Commissione provinciale espropri, VAM 2026 provincia di Frosinone
+  url: https://regione.lazio.it/sites/default/files/2026-03/VAM-frosinone-2026.pdf
 - nome: Agenzia delle Entrate, valori agricoli medi
   url: https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/valori-agricoli-medi
 - nome: CREA, Indagine sul mercato fondiario in Italia, Rapporto 2024
@@ -25,30 +27,31 @@ pubblicato: '2026-11-28'
 aggiornato: '2026-11-28'
 ---
 
-# Valori agricoli medi 2022: regione agraria n. 4, provincia di Frosinone
+# Valori agricoli medi 2026: regione agraria n. 4, provincia di Frosinone
 
-**La regione agraria n. 4 della provincia di Frosinone comprende 6 comuni: Villa Latina, Atina, Belmonte Castello, Casalattico, Colle San Magno, Terelle. Per l’annualità 2022 la commissione provinciale ha fissato valori per 14 tipi di coltura, dai 2.300 € per ettaro di pascolo cespugliato ai 37.400 € di orto irriguo.**
+**La regione agraria n. 4 della provincia di Frosinone comprende 6 comuni: Villa Latina, Atina, Belmonte Castello, Casalattico, Colle San Magno, Terelle. Per l’annualità 2026 la commissione provinciale ha fissato valori per 15 tipi di coltura, dai 2.700 € per ettaro di incolto promiscuo ai 22.200 € di frutteto.**
 
 ## Valore agricolo medio per ettaro
 
 | Coltura | Valore agricolo medio (€/ha) |
 |---|---|
-| Orto irriguo | 37.400 € |
-| Seminativo arborato irriguo | 21.200 € |
-| Vigneto | 19.200 € |
-| Seminativo irriguo | 15.400 € |
-| Castagneto da frutto | 14.500 € |
-| Uliveto | 14.200 € |
-| Seminativo arborato | 11.100 € |
-| Seminativo | 8.900 € |
-| Bosco d’alto fusto | 4.400 € |
-| Bosco misto | 4.400 € |
-| Bosco ceduo | 2.900 € |
-| Pascolo arborato | 2.400 € |
-| Pascolo | 2.300 € |
-| Pascolo cespugliato | 2.300 € |
+| Frutteto | 22.200 € |
+| Vigneto | 21.000 € |
+| Sem.arb.irriguo | 18.800 € |
+| Seminativo irriguo | 17.000 € |
+| Uliveto | 16.100 € |
+| Seminativo arborato | 12.200 € |
+| Prato | 10.500 € |
+| Castagneto da frutto | 10.500 € |
+| Seminativo | 9.700 € |
+| Bosco d'alto fusto | 4.300 € |
+| Pascolo arborato | 3.100 € |
+| Bosco ceduo | 3.100 € |
+| Pascolo | 2.700 € |
+| Pascolo cespugliato | 2.700 € |
+| Incolto promiscuo | 2.700 € |
 
-Fonte: Agenzia delle Entrate, Ufficio provinciale di Frosinone, valori agricoli medi annualità 2022.
+Fonte: Regione Lazio, Commissione provinciale espropri, valori agricoli medi 2026.
 
 ## I comuni
 
@@ -56,7 +59,7 @@ Villa Latina, Atina, Belmonte Castello, Casalattico, Colle San Magno, Terelle.
 
 ## Il confronto in provincia
 
-Per il seminativo il valore qui è 8.900 € per ettaro: circa il 3% in meno della mediana delle regioni agrarie della provincia (9.150 €).
+Per il seminativo il valore qui è 9.700 € per ettaro: circa il 12% in meno della mediana delle regioni agrarie della provincia (11.000 €).
 
 ## Valore agricolo medio e prezzo di mercato
 
