@@ -60,6 +60,13 @@ Ecco i valori per coltura e zona che il CREA ha rilevato nel 2024:
 | Alto Adige, oltre i 1.000 metri | prati meccanizzabili | 100.000–150.000 |
 | Trentino-Alto Adige | boschi | 8.000–24.000 |
 
+## Per tipo di terreno in Trentino-Alto Adige
+
+- [Frutteti in Trentino-Alto Adige](/guide/vendere-frutteto-trentino-alto-adige)
+- [Prati e pascoli in Trentino-Alto Adige](/guide/vendere-prato-o-pascolo-trentino-alto-adige)
+- [Seminativi in Trentino-Alto Adige](/guide/vendere-seminativo-trentino-alto-adige)
+- [Vigneti in Trentino-Alto Adige](/guide/vendere-vigneto-trentino-alto-adige)
+
 ## Prima di mettere in vendita
 
 Le regole sono nazionali anche in Trentino-Alto Adige: certificato di destinazione urbanistica del Comune, [prelazione agraria](/guide/prelazione-agraria) di affittuario o confinante coltivatore, imposta di registro a carico di chi compra.

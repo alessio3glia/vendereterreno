@@ -53,6 +53,10 @@ Le quotazioni riportate dal CREA per il 2024, raccolte da operatori e testimoni 
 | Colline litoranee del Chietino meridionale | vigneti DOC | 30.000–35.000 |
 | Colline di Teramo, Roseto, Giulianova | vigneti DOC | oltre 50.000 nei valori massimi |
 
+## Per tipo di terreno in Abruzzo
+
+- [Vigneti in Abruzzo](/guide/vendere-vigneto-abruzzo)
+
 ## Prima di mettere in vendita
 
 Le regole sono nazionali anche in Abruzzo: certificato di destinazione urbanistica del Comune, [prelazione agraria](/guide/prelazione-agraria) di affittuario o confinante coltivatore, imposta di registro a carico di chi compra.

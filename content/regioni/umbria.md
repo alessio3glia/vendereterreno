@@ -52,6 +52,10 @@ Il CREA ha raccolto per il 2024 queste quotazioni, in euro per ettaro:
 | Colline di Terni | seminativi asciutti | 9.000–13.000 |
 | Colline di Terni | oliveti | 12.000–15.000 |
 
+## Per tipo di terreno in Umbria
+
+- [Seminativi in Umbria](/guide/vendere-seminativo-umbria)
+
 ## I passaggi della vendita
 
 Le regole sono nazionali anche in Umbria: certificato di destinazione urbanistica del Comune, [prelazione agraria](/guide/prelazione-agraria) di affittuario o confinante coltivatore, imposta di registro a carico di chi compra.

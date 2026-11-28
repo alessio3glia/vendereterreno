@@ -59,6 +59,11 @@ Ecco i valori per coltura e zona che il CREA ha rilevato nel 2024:
 | Friuli-Venezia Giulia | frutteti | poco oltre 35.000 |
 | Terreni ceduti per fotovoltaico | seminativi | circa 60.000 |
 
+## Per tipo di terreno in Friuli-Venezia Giulia
+
+- [Seminativi in Friuli-Venezia Giulia](/guide/vendere-seminativo-friuli-venezia-giulia)
+- [Vigneti in Friuli-Venezia Giulia](/guide/vendere-vigneto-friuli-venezia-giulia)
+
 ## Cosa preparare
 
 Le leggi sulla vendita valgono in tutta Italia, Friuli-Venezia Giulia compresa: servono il [certificato di destinazione urbanistica](/guide/certificato-di-destinazione-urbanistica) e la verifica della [prelazione agraria](/guide/prelazione-agraria).

@@ -61,6 +61,12 @@ Le quotazioni riportate dal CREA per il 2024, raccolte da operatori e testimoni 
 | Romangia e Anglona | oliveti | fino a 23.000 |
 | Gallura | sugherete | circa 2.500 |
 
+## Per tipo di terreno in Sardegna
+
+- [Oliveti in Sardegna](/guide/vendere-oliveto-sardegna)
+- [Seminativi in Sardegna](/guide/vendere-seminativo-sardegna)
+- [Vigneti in Sardegna](/guide/vendere-vigneto-sardegna)
+
 ## I passaggi della vendita
 
 Le regole sono nazionali anche in Sardegna: certificato di destinazione urbanistica del Comune, [prelazione agraria](/guide/prelazione-agraria) di affittuario o confinante coltivatore, imposta di registro a carico di chi compra.

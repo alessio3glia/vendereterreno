@@ -25,7 +25,7 @@ const FAQ = [
 
 export default function Home() {
   const regioni = tutti("regione");
-  const guide = tutti("guida");
+  const guide = tutti("guida").filter((g) => !g.dati.some(([k]) => k === "Regione"));
   const faqLd = ld({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.d, acceptedAnswer: { "@type": "Answer", text: f.r } })) });
   return (
     <Cornice modulo={false}>

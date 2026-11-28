@@ -74,6 +74,12 @@ Ecco i valori per coltura e zona che il CREA ha rilevato nel 2024:
 | Valdinievole | oliveti | 20.000–38.000 |
 | Pistoiese | ortoflorovivaismo | media circa 200.000, fino a 270.000 |
 
+## Per tipo di terreno in Toscana
+
+- [Oliveti in Toscana](/guide/vendere-oliveto-toscana)
+- [Seminativi in Toscana](/guide/vendere-seminativo-toscana)
+- [Vigneti in Toscana](/guide/vendere-vigneto-toscana)
+
 ## Cosa preparare
 
 Le leggi sulla vendita valgono in tutta Italia, Toscana compresa: servono il [certificato di destinazione urbanistica](/guide/certificato-di-destinazione-urbanistica) e la verifica della [prelazione agraria](/guide/prelazione-agraria).

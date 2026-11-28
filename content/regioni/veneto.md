@@ -73,6 +73,11 @@ Ecco i valori per coltura e zona che il CREA ha rilevato nel 2024:
 | Rodigino | terreni orticoli | 40.000–50.000 |
 | Rodigino | canone annuo per diritto di superficie (impianti energetici) | 4.000–6.000 l’anno per 20–30 anni |
 
+## Per tipo di terreno in Veneto
+
+- [Seminativi in Veneto](/guide/vendere-seminativo-veneto)
+- [Vigneti in Veneto](/guide/vendere-vigneto-veneto)
+
 ## Cosa preparare
 
 Che il terreno sia in Veneto o altrove, i passaggi sono gli stessi: [documenti](/guide/documenti-per-vendere-un-terreno), [prelazione](/guide/prelazione-agraria), preliminare e rogito.

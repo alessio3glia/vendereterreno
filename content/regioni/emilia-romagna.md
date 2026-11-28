@@ -57,6 +57,11 @@ Il CREA ha raccolto per il 2024 queste quotazioni, in euro per ettaro:
 | Pianura romagnola | seminativi irrigui | intorno a 44.000 |
 | Romagna | vigneti DOC | circa 45.000; 41.000 senza denominazione |
 
+## Per tipo di terreno in Emilia-Romagna
+
+- [Seminativi in Emilia-Romagna](/guide/vendere-seminativo-emilia-romagna)
+- [Vigneti in Emilia-Romagna](/guide/vendere-vigneto-emilia-romagna)
+
 ## Cosa preparare
 
 Le regole sono nazionali anche in Emilia-Romagna: certificato di destinazione urbanistica del Comune, [prelazione agraria](/guide/prelazione-agraria) di affittuario o confinante coltivatore, imposta di registro a carico di chi compra.

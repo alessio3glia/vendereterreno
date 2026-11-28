@@ -65,6 +65,13 @@ Il CREA ha raccolto per il 2024 queste quotazioni, in euro per ettaro:
 | Pianura a sud di Novara | risaie | 25.000–45.000 |
 | Baragge (Vercellese) | risaie | 18.000–45.000 |
 
+## Per tipo di terreno in Piemonte
+
+- [Frutteti in Piemonte](/guide/vendere-frutteto-piemonte)
+- [Risaie in Piemonte](/guide/vendere-risaia-piemonte)
+- [Seminativi in Piemonte](/guide/vendere-seminativo-piemonte)
+- [Vigneti in Piemonte](/guide/vendere-vigneto-piemonte)
+
 ## Cosa preparare
 
 Le regole sono nazionali anche in Piemonte: certificato di destinazione urbanistica del Comune, [prelazione agraria](/guide/prelazione-agraria) di affittuario o confinante coltivatore, imposta di registro a carico di chi compra.

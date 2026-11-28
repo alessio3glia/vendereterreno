@@ -42,6 +42,12 @@ def pagina(rs):
                   '| Zona | Terreno | Valore (€/ha) |\n|---|---|---|\n' + '\n'.join(f'| {z} | {c} | {val} |' for z, c, val in righe)]
     else:
         corpo += ['## Le quotazioni per coltura', f'Per {n} il rapporto 2024 del CREA non riporta quotazioni per singola coltura: il riferimento resta la media per zona altimetrica qui sopra, insieme ai valori agricoli medi della provincia pubblicati dall’Agenzia delle Entrate.']
+    import glob, os
+    figlie = sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'guide', f'vendere-*-{rs}.md')))
+    if figlie:
+        import yaml
+        voci = [(os.path.basename(f)[:-3], yaml.safe_load(open(f).read().split('---')[1])['breve']) for f in figlie]
+        corpo += [f'## Per tipo di terreno {i}', '\n'.join(f'- [{b}](/guide/{sl})' for sl, b in voci)]
     corpo += [v('## Prima di mettere in vendita', '## Cosa preparare', '## I passaggi della vendita'),
               v(f'Le regole sono nazionali anche {i}: certificato di destinazione urbanistica del Comune, [prelazione agraria](/guide/prelazione-agraria) di affittuario o confinante coltivatore, imposta di registro a carico di chi compra.',
                 f'Le leggi sulla vendita valgono in tutta Italia, {n} compresa: servono il [certificato di destinazione urbanistica](/guide/certificato-di-destinazione-urbanistica) e la verifica della [prelazione agraria](/guide/prelazione-agraria).',

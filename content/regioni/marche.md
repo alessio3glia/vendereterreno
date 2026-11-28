@@ -54,6 +54,10 @@ Ecco i valori per coltura e zona che il CREA ha rilevato nel 2024:
 | Collina litoranea del Pesarese e del Maceratese | seminativi irrigui | fino a 40.000 |
 | Bassa collina di Ancona (Osimo, Senigallia) | terreni orticoli | 24.000–36.000 |
 
+## Per tipo di terreno nelle Marche
+
+- [Terreni orticoli nelle Marche](/guide/vendere-terreno-orticolo-marche)
+
 ## I passaggi della vendita
 
 Le regole sono nazionali anche nelle Marche: certificato di destinazione urbanistica del Comune, [prelazione agraria](/guide/prelazione-agraria) di affittuario o confinante coltivatore, imposta di registro a carico di chi compra.
