@@ -3,6 +3,8 @@ import Cornice, { Richiesta } from "@/components/Cornice";
 import Icona from "@/components/Icona";
 import { SITO_CONFIG as C } from "@/sito.config";
 import { ld, tutti } from "@/lib/contenuti";
+import Zolla from "@/components/Zolla";
+import { FOTO, src, srcSet } from "@/lib/foto";
 
 export const metadata = { alternates: { canonical: "/" } };
 export const revalidate = 3600;
@@ -14,6 +16,20 @@ const PERCORSO: { nome: string; riga: string; ico: string; href: string }[] = [
   { nome: "Prelazione agraria", riga: "Affittuario o confinante coltivatore: 30 giorni per comprare al tuo posto.", ico: "utenti", href: "/guide/prelazione-agraria" },
   { nome: "Notifica", riga: "Raccomandata con il preliminare firmato: senza, resta aperto il riscatto.", ico: "messaggio", href: "/guide/notifica-della-prelazione-agraria" },
   { nome: "Tasse", riga: "Chi compra paga il registro; tu la plusvalenza solo in alcuni casi.", ico: "calendario", href: "/guide/tasse-vendita-terreno-agricolo" },
+];
+
+// Le colture che valgono di più: testi presi dalle guide del sito.
+const COLTURE = [
+  { f: FOTO.langhe, t: "Vigneti", p: "Valgono molto più di un seminativo, soprattutto in zona DOC o DOCG.", href: "/guide/vendere-un-vigneto" },
+  { f: FOTO.ostuni, t: "Oliveti", p: "Tra 10.000 e 30.000 euro per ettaro secondo le quotazioni regionali del CREA.", href: "/guide/vendere-un-oliveto" },
+  { f: FOTO.burano, t: "Seminativi", p: "L’acqua può raddoppiare il valore di un seminativo.", href: "/guide/valore-seminativo-irriguo-per-ettaro" },
+];
+
+// I casi più frequenti, con la regola che li governa (dalle guide).
+const CASI = [
+  { f: FOTO.rotoballe, ico: "utenti", t: "Terreno affittato", p: "Il contratto continua con chi compra e l’affittuario coltivatore ha la prelazione.", href: "/guide/vendere-un-terreno-affittato" },
+  { f: FOTO.astratta, ico: "documento", t: "Terreno ereditato", p: "Servono successione, voltura catastale e accettazione dell’eredità. Firmano tutti gli eredi.", href: "/guide/vendere-un-terreno-ereditato" },
+  { f: FOTO.stefano, ico: "mappa", t: "In comproprietà", p: "Serve il consenso di tutti, ma ciascuno può vendere la propria quota.", href: "/guide/vendere-un-terreno-in-comproprieta" },
 ];
 
 const FAQ = [
@@ -30,7 +46,8 @@ export default function Home() {
   return (
     <Cornice modulo={false}>
       <div dangerouslySetInnerHTML={{ __html: faqLd }} />
-      <section className="ap-apertura">
+      <section className="ap-apertura ap-con-foto">
+        <img className="ap-foto" data-parallax="0.1" src={src(FOTO.siepi)} srcSet={srcSet(FOTO.siepi)} sizes="100vw" alt="" fetchPriority="high" style={{ objectPosition: FOTO.siepi.pos }} />
         <div className="w ap-griglia">
           <div className="ap-testo">
             <span className="occhiello">Valutazione gratuita e riservata</span>
@@ -57,7 +74,7 @@ export default function Home() {
               </li>
             </ul>
           </div>
-          <div className="checklist" aria-label="Valore medio per ettaro, per area">
+          <div className="checklist checklist-vetro" data-tilt="6" aria-label="Valore medio per ettaro, per area">
             <div className="checklist-testa">
               <b>Un ettaro, in media</b>
               <span>CREA 2024</span>
@@ -93,7 +110,7 @@ export default function Home() {
           </div>
           <div className="ademp-griglia">
             {PERCORSO.map((x, i) => (
-              <Link href={x.href} className="ademp rv" key={x.nome} style={{ ["--d" as string]: i % 4 }}>
+              <Link href={x.href} className={`ademp rv${i === 0 ? " ademp-principale" : ""}`} key={x.nome} style={{ ["--d" as string]: i % 4 }}>
                 <span className="ademp-testa">
                   <span className="ico"><Icona n={x.ico} /></span>
                   <span className="ademp-num">{String(i + 1).padStart(2, "0")}</span>
@@ -102,7 +119,52 @@ export default function Home() {
                 <p>{x.riga}</p>
               </Link>
             ))}
+            <Link href="/calcolo-imposte-terreno" className="ademp ademp-extra rv" style={{ ["--d" as string]: 3 }}>
+              <span className="ademp-testa">
+                <span className="ico"><Icona n="euro" /></span>
+              </span>
+              <h3>Calcolo imposte</h3>
+              <p>Registro al 15% o al 9%, o piccola proprietà contadina: quanto paga chi compra.</p>
+            </Link>
           </div>
+        </div>
+      </section>
+
+      <section className="colture" aria-labelledby="colture-titolo">
+        <div className="w">
+          <div className="testa testa-split">
+            <div>
+              <span className="occhiello">Che terreno vendi</span>
+              <h2 id="colture-titolo">La coltura cambia il prezzo.</h2>
+            </div>
+            <p>Vigneti, frutteti e terreni irrigui valgono molto di più di un seminativo asciutto. Per ognuno, le quotazioni del CREA.</p>
+          </div>
+          <div className="colture-griglia">
+            {COLTURE.map((c, i) => (
+              <Link href={c.href} className="coltura-tile rv" data-tilt="7" key={c.t} style={{ ["--d" as string]: i }}>
+                <img src={src(c.f)} srcSet={srcSet(c.f)} sizes="(max-width: 900px) 100vw, 480px" alt={c.f.alt} loading="lazy" style={{ objectPosition: c.f.pos }} />
+                <span className="coltura-testo">
+                  <b>{c.t}</b>
+                  <span>{c.p}</span>
+                  <span className="vai">Leggi la guida <Icona n="freccia" size={16} /></span>
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="nastro" aria-label="Le regioni con i valori del CREA">
+        <div className="nastro-scorre">
+          {[0, 1].map((k) => (
+            <ul key={k} aria-hidden={k === 1 ? true : undefined}>
+              {regioni.map((r) => (
+                <li key={r.url}>
+                  <Icona n="terreno" size={16} /> {r.luogo ?? r.titolo}
+                </li>
+              ))}
+            </ul>
+          ))}
         </div>
       </section>
 
@@ -134,6 +196,20 @@ export default function Home() {
               <h2>Ogni caso, con la sua regola.</h2>
             </div>
             <p>Terreno affittato, ereditato, in comproprietà, edificabile; vigneti, oliveti e boschi.</p>
+          </div>
+          <div className="carte carte-3 casi">
+            {CASI.map((c, i) => (
+              <Link href={c.href} className="carta carta-foto rv" key={c.t} style={{ ["--d" as string]: i }}>
+                <span className="carta-img">
+                  <img src={src(c.f)} srcSet={srcSet(c.f)} sizes="(max-width: 700px) 100vw, 400px" alt={c.f.alt} loading="lazy" style={{ objectPosition: c.f.pos }} />
+                  <span className="ico"><Icona n={c.ico} size={22} /></span>
+                </span>
+                <span className="carta-corpo">
+                  <h3>{c.t}</h3>
+                  <p>{c.p}</p>
+                </span>
+              </Link>
+            ))}
           </div>
           <div className="pratiche-lista">
             {guide.map((g, i) => (
@@ -167,7 +243,7 @@ export default function Home() {
         </div>
       </section>
 
-      <Richiesta />
+      <Richiesta oggetto={<Zolla size={250} />} />
     </Cornice>
   );
 }

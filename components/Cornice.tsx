@@ -2,11 +2,13 @@ import Link from 'next/link'
 import { SITO_CONFIG as C } from '@/sito.config'
 import { tutti } from '@/lib/contenuti'
 import Icona from './Icona'
+import Marchio from './Marchio'
+import { Crediti } from '@/lib/foto'
 import Modulo from './Modulo'
 import MenuMobile from './MenuMobile'
 
 // La richiesta di preventivo: usata in fondo alle pagine e nella home.
-export function Richiesta({ titolo }: { titolo?: string }) {
+export function Richiesta({ titolo, oggetto }: { titolo?: string; oggetto?: React.ReactNode }) {
   const o = C.organizzazione
   return (
     <section className="richiesta" id="preventivo">
@@ -38,6 +40,7 @@ export function Richiesta({ titolo }: { titolo?: string }) {
                 </div>
               </div>
             )}
+            {oggetto}
           </div>
           <Modulo />
         </div>
@@ -60,10 +63,7 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
       <header className="testata">
         <div className="w">
           <Link href="/" className="marchio" aria-label={`${C.nome}, pagina iniziale`}>
-            <span className="marchio-segno">
-              <Icona n="terreno" size={20} />
-            </span>
-            {C.nome}
+            <Marchio />
           </Link>
           <nav aria-label="Menu principale" className="menu">
             <Link href="/regioni">Prezzi per regione</Link>
@@ -99,10 +99,7 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
           <div className="piede-griglia">
             <div>
               <Link href="/" className="marchio">
-                <span className="marchio-segno">
-                  <Icona n="terreno" size={20} />
-                </span>
-                {C.nome}
+                <Marchio chiaro />
               </Link>
               <p>{C.descrizione}</p>
             </div>
@@ -158,6 +155,7 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
               </ul>
             </div>
           </div>
+          <Crediti />
           <div className="piede-legale">
             <span>
               {o.ragioneSociale}
