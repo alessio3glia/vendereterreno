@@ -67,7 +67,7 @@ export const FOTO = {
 
 export type NomeFoto = keyof typeof FOTO
 
-const base = (f: Scheda) => `https://upload.wikimedia.org/wikipedia/commons/thumb/${f.hash}/${f.file}`
+const base = (f: Scheda) => `/wm/thumb/${f.hash}/${f.file}`
 export const paginaFile = (f: Scheda) => `https://commons.wikimedia.org/wiki/File:${f.file}`
 
 export default function Foto({
