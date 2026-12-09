@@ -34,7 +34,7 @@ export default function Modulo({ breve = false }: { breve?: boolean }) {
     return (
       <div className={`modulo ${breve ? 'breve' : ''}`}>
         <p className="esito" role="status">
-          Richiesta inviata. Ti ricontatta un professionista della tua città all&apos;indirizzo che hai indicato.
+          Richiesta inviata. Ti ricontattiamo ai recapiti che hai indicato per la valutazione del terreno.
         </p>
       </div>
     )
@@ -81,7 +81,7 @@ export default function Modulo({ breve = false }: { breve?: boolean }) {
         </span>
       </label>
       <button type="submit" className="btn btn-pieno largo-btn" disabled={stato === 'invio'} aria-busy={stato === 'invio'}>
-        {stato === 'invio' ? 'Invio in corso' : 'Invia la richiesta'}
+        {stato === 'invio' ? 'Invio in corso' : 'Chiedi la valutazione'}
       </button>
       {stato === 'errore' && <p className="errore">{errore}. Riprova, oppure scrivici all&apos;indirizzo email in fondo alla pagina.</p>}
     </form>

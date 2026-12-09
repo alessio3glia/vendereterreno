@@ -1,20 +1,42 @@
 import Link from "next/link";
 import Cornice, { Richiesta } from "@/components/Cornice";
-import Icona from "@/components/Icona";
+import Foto, { FOTO, type NomeFoto } from "@/components/Foto";
 import { SITO_CONFIG as C } from "@/sito.config";
-import { ld, tutti } from "@/lib/contenuti";
+import { ld, trova, tutti } from "@/lib/contenuti";
+import { accorcia } from "@/lib/html";
+import { regioniValori } from "@/lib/terreni";
 
 export const metadata = { alternates: { canonical: "/" } };
 export const revalidate = 3600;
 
-const PERCORSO: { nome: string; riga: string; ico: string; href: string }[] = [
-  { nome: "Quanto vale", riga: "Valori per ettaro del CREA per zona e coltura, poi le correzioni per acqua, accesso e forma.", ico: "euro", href: "/guide/quanto-vale-un-terreno-agricolo" },
-  { nome: "Documenti", riga: "Provenienza, visura, mappa catastale, contratti d’affitto, eredità.", ico: "documento", href: "/guide/documenti-per-vendere-un-terreno" },
-  { nome: "Certificato urbanistico", riga: "Lo rilascia il Comune e va allegato all’atto, altrimenti è nullo.", ico: "timbro", href: "/guide/certificato-di-destinazione-urbanistica" },
-  { nome: "Prelazione agraria", riga: "Affittuario o confinante coltivatore: 30 giorni per comprare al tuo posto.", ico: "utenti", href: "/guide/prelazione-agraria" },
-  { nome: "Notifica", riga: "Raccomandata con il preliminare firmato: senza, resta aperto il riscatto.", ico: "messaggio", href: "/guide/notifica-della-prelazione-agraria" },
-  { nome: "Tasse", riga: "Chi compra paga il registro; tu la plusvalenza solo in alcuni casi.", ico: "calendario", href: "/guide/tasse-vendita-terreno-agricolo" },
+// Il percorso di una vendita, nell'ordine in cui si affronta.
+const PERCORSO: { nome: string; riga: string; href: string }[] = [
+  { nome: "Quanto vale", riga: "Valori per ettaro del CREA per zona e coltura, poi le correzioni per acqua, accesso e forma.", href: "/guide/quanto-vale-un-terreno-agricolo" },
+  { nome: "Documenti", riga: "Provenienza, visura, mappa catastale, contratti d’affitto, eredità.", href: "/guide/documenti-per-vendere-un-terreno" },
+  { nome: "Certificato urbanistico", riga: "Lo rilascia il Comune e va allegato all’atto, altrimenti è nullo.", href: "/guide/certificato-di-destinazione-urbanistica" },
+  { nome: "Prelazione agraria", riga: "Affittuario o confinante coltivatore: 30 giorni per comprare al tuo posto.", href: "/guide/prelazione-agraria" },
+  { nome: "Notifica", riga: "Raccomandata con il preliminare firmato: senza, resta aperto il riscatto.", href: "/guide/notifica-della-prelazione-agraria" },
+  { nome: "Tasse", riga: "Chi compra paga il registro; tu la plusvalenza solo in alcuni casi.", href: "/guide/tasse-vendita-terreno-agricolo" },
 ];
+
+const COLTURE: { nome: string; foto: NomeFoto; guida: string; posizione?: string }[] = [
+  { nome: "Vigneti", foto: "langhe", guida: "vendere-un-vigneto" },
+  { nome: "Uliveti", foto: "ulivi", guida: "vendere-un-oliveto" },
+  { nome: "Seminativi", foto: "piemonte", guida: "valore-seminativo-irriguo-per-ettaro", posizione: "50% 70%" },
+  { nome: "Boschi", foto: "castagni", guida: "vendere-un-bosco", posizione: "60% 50%" },
+];
+const ALTRE_COLTURE = ["quanto-vale-un-ettaro-di-noccioleto", "quanto-vale-un-ettaro-di-agrumeto", "quanto-vale-un-ettaro-di-risaia", "prezzo-terreno-con-serre", "vendere-un-rudere-o-casale", "vendere-un-terreno-edificabile"];
+
+const CASI: { titolo: string; guide: string[] }[] = [
+  { titolo: "Eredità e comproprietà", guide: ["vendere-un-terreno-ereditato", "documenti-vendita-terreno-ereditato", "vendere-un-terreno-in-comproprieta"] },
+  { titolo: "Usucapione", guide: ["usucapione-terreno-agricolo", "usucapione-terreno-agricolo-5-anni", "vendere-terreno-usucapito", "costi-usucapione-terreno"] },
+  { titolo: "Titoli PAC", guide: ["titoli-pac-cosa-sono", "titoli-pac-e-vendita-del-terreno", "vendere-o-affittare-titoli-pac"] },
+  { titolo: "Affitto e prelazione", guide: ["vendere-un-terreno-affittato", "affittare-o-vendere-un-terreno-agricolo", "riscatto-agrario"] },
+  { titolo: "Vincoli e pesi", guide: ["servitu-di-passaggio-terreno", "terreno-con-uso-civico", "vendere-un-terreno-con-ipoteca", "esproprio-di-un-terreno-agricolo"] },
+  { titolo: "Tasse di chi vende", guide: ["plusvalenza-vendita-terreno", "rivalutazione-del-valore-del-terreno"] },
+];
+
+const MEDIE: [string, string][] = [["Nord-Est", "47.100 €"], ["Nord-Ovest", "35.200 €"], ["Centro", "15.100 €"], ["Meridione", "13.300 €"], ["Isole", "8.600 €"]];
 
 const FAQ = [
   { d: "Quanto vale un ettaro di terreno agricolo in Italia?", r: "Secondo il CREA, nel 2024 in media circa 22.400 euro, con forti differenze: 47.100 nel Nord-Est, 35.200 nel Nord-Ovest, 15.100 al Centro, 13.300 nel Meridione, 8.600 nelle Isole." },
@@ -24,138 +46,174 @@ const FAQ = [
 ];
 
 export default function Home() {
-  const regioni = tutti("regione");
-  const guide = tutti("guida").filter((g) => !g.dati.some(([k]) => k === "Regione"));
+  const regioni = regioniValori();
+  const nProvince = tutti("luogo").length;
   const faqLd = ld({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.d, acceptedAnswer: { "@type": "Answer", text: f.r } })) });
+  const guida = (slug: string) => trova("guida", slug);
   return (
     <Cornice modulo={false}>
       <div dangerouslySetInnerHTML={{ __html: faqLd }} />
-      <section className="ap-apertura">
-        <div className="w ap-griglia">
-          <div className="ap-testo">
-            <span className="occhiello">Valutazione gratuita e riservata</span>
-            <h1>
-              Vendere un terreno agricolo,
-              <br />
-              <span className="verde">al giusto prezzo.</span>
-            </h1>
-            <p className="sotto">{C.sottotitolo}</p>
+
+      <section className="hero">
+        <div className="w hero-griglia">
+          <div className="hero-testo">
+            <h1>Vendere un terreno agricolo, al giusto prezzo.</h1>
+            <p className="hero-sotto">{C.sottotitolo}</p>
             <div className="azioni">
               <a href="#preventivo" className="btn btn-pieno">
-                Chiedi una valutazione <Icona n="freccia" size={18} />
+                Chiedi una valutazione gratuita
               </a>
-              <Link href="/regioni" className="btn btn-contorno">
+              <Link href="/regioni" className="link-forte">
                 Prezzi della tua regione
               </Link>
             </div>
-            <ul className="ap-fiducia">
-              <li>
-                <Icona n="documento" size={18} /> Dati CREA e norme citate
-              </li>
-              <li>
-                <Icona n="calendario" size={18} /> Aggiornato a novembre 2026
-              </li>
-            </ul>
+            <p className="hero-nota">Dati CREA e Agenzia delle Entrate, norme citate pagina per pagina. Aggiornato a novembre 2026.</p>
           </div>
-          <div className="checklist" aria-label="Valore medio per ettaro, per area">
-            <div className="checklist-testa">
-              <b>Un ettaro, in media</b>
-              <span>CREA 2024</span>
+          <figure className="hero-foto">
+            <Foto n="orcia" prima sizes="(max-width: 880px) 100vw, 44vw" />
+            <figcaption>{FOTO.orcia.luogo}</figcaption>
+            <div className="cartiglio" aria-label="Valore medio di un ettaro agricolo per area, CREA 2024">
+              <p className="cartiglio-titolo">Un ettaro agricolo, in media</p>
+              <dl>
+                {MEDIE.map(([a, v]) => (
+                  <div key={a}>
+                    <dt>{a}</dt>
+                    <dd>{v}</dd>
+                  </div>
+                ))}
+                <div className="cartiglio-tot">
+                  <dt>Italia</dt>
+                  <dd>22.400 €</dd>
+                </div>
+              </dl>
+              <p className="cartiglio-fonte">
+                Fonte: CREA, mercato fondiario 2024. <Link href="/guide/quanto-vale-un-terreno-agricolo">Come si stima</Link>
+              </p>
             </div>
-            <ol className="passi-lista">
-              {[["Nord-Est", "47.100 €"], ["Nord-Ovest", "35.200 €"], ["Centro", "15.100 €"], ["Meridione", "13.300 €"], ["Isole", "8.600 €"], ["Italia", "22.400 €"]].map(([a, v]) => (
-                <li key={a}>
-                  <Link href="/guide/quanto-vale-un-terreno-agricolo">
-                    <span className="nome">{a}</span>
-                    <span className="stati"><span className="tag tag-s">{v}</span></span>
-                  </Link>
-                </li>
+          </figure>
+        </div>
+      </section>
+
+      <section className="sezione percorso-sez" id="percorso" aria-labelledby="percorso-titolo">
+        <div className="w percorso-griglia">
+          <div className="percorso-lato">
+            <h2 id="percorso-titolo">Dalla stima al rogito</h2>
+            <p>Un terreno agricolo non si vende come una casa: c’è chi ha diritto di comprare per primo, e un certificato del Comune senza cui l’atto non vale.</p>
+            <figure className="foto-mappa">
+              <Foto n="mappa" sizes="(max-width: 880px) 100vw, 34vw" posizione="50% 40%" />
+              <figcaption>{FOTO.mappa.luogo}</figcaption>
+            </figure>
+          </div>
+          <ol className="percorso-lista">
+            {PERCORSO.map((x, i) => (
+              <li key={x.nome}>
+                <span className="percorso-n" aria-hidden="true">
+                  {i + 1}
+                </span>
+                <div>
+                  <h3>
+                    <Link href={x.href}>{x.nome}</Link>
+                  </h3>
+                  <p>{x.riga}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      <section className="sezione colture-sez" id="colture" aria-labelledby="colture-titolo">
+        <div className="w">
+          <div className="testa">
+            <h2 id="colture-titolo">Ogni coltura ha il suo prezzo</h2>
+            <p>Un vigneto a denominazione, un uliveto secolare, un seminativo irriguo e un bosco ceduo non si stimano allo stesso modo. Le guide spiegano cosa conta per ciascuno.</p>
+          </div>
+          <div className="appezzamenti">
+            {COLTURE.map((c, i) => {
+              const g = guida(c.guida);
+              return (
+                <Link href={g?.url ?? "/guide"} className={`appezzamento app-${i + 1}`} key={c.nome}>
+                  <Foto n={c.foto} sizes="(max-width: 700px) 100vw, 50vw" posizione={c.posizione} />
+                  <span className="appezzamento-testo">
+                    <b>{c.nome}</b>
+                    {g && <span>{accorcia(g.descrizione, 110)}</span>}
+                  </span>
+                </Link>
+              );
+            })}
+          </div>
+          <p className="altre-colture">
+            E poi:{" "}
+            {ALTRE_COLTURE.map(guida)
+              .filter((g) => !!g)
+              .map((g, i, a) => (
+                <span key={g!.url}>
+                  <Link href={g!.url}>{(g!.breve ?? g!.titolo).toLowerCase()}</Link>
+                  {i < a.length - 1 ? ", " : "."}
+                </span>
               ))}
-            </ol>
-            <p className="checklist-nota">
-              <Icona n="lampo" size={15} />
-              <span>
-                Vigneti, frutteti e terreni irrigui valgono molto di più: <Link href="/regioni">guarda la tua regione</Link>.
-              </span>
+          </p>
+        </div>
+      </section>
+
+      <section className="sezione registro-sez" id="regioni" aria-labelledby="regioni-titolo">
+        <div className="w">
+          <div className="testa testa-larga">
+            <h2 id="regioni-titolo">Quanto vale un ettaro, regione per regione</h2>
+            <p>
+              Valore medio 2024 secondo il CREA. Ogni pagina ha i valori per montagna, collina e pianura e le quotazioni per coltura. Per il dettaglio comunale ci sono i{" "}
+              <Link href="/valori-agricoli-medi">valori agricoli medi di {nProvince} province</Link>.
             </p>
           </div>
-        </div>
-      </section>
-
-      <section className="sezione" id="percorso">
-        <div className="w">
-          <div className="testa testa-split">
-            <div>
-              <span className="occhiello">Passo per passo</span>
-              <h2>Dalla stima al rogito.</h2>
-            </div>
-            <p>Un terreno agricolo non si vende come una casa: c’è chi ha diritto di comprare per primo e un certificato del Comune senza cui l’atto non vale.</p>
-          </div>
-          <div className="ademp-griglia">
-            {PERCORSO.map((x, i) => (
-              <Link href={x.href} className="ademp rv" key={x.nome} style={{ ["--d" as string]: i % 4 }}>
-                <span className="ademp-testa">
-                  <span className="ico"><Icona n={x.ico} /></span>
-                  <span className="ademp-num">{String(i + 1).padStart(2, "0")}</span>
-                </span>
-                <h3>{x.nome}</h3>
-                <p>{x.riga}</p>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="sezione sezione-cielo" id="regioni">
-        <div className="w">
-          <div className="testa testa-split">
-            <div>
-              <span className="occhiello">Regione per regione</span>
-              <h2>Quanto vale un ettaro dove si trova il tuo terreno.</h2>
-            </div>
-            <p>Per ogni regione i valori medi del CREA per montagna, collina e pianura, e le quotazioni per vigneti, oliveti, seminativi e frutteti.</p>
-          </div>
-          <p style={{ marginBottom: 14 }}>
-            E i <Link href="/valori-agricoli-medi">valori agricoli medi di {tutti("luogo").length} province</Link>, regione agraria per regione agraria.
-          </p>
-          <div className="attivita-chip">
+          <ul className="registro">
             {regioni.map((r) => (
-              <Link href={r.url} key={r.url}>{r.luogo ?? r.titolo}</Link>
+              <li key={r.url}>
+                <Link href={r.url}>
+                  <span className="registro-nome">{r.nome}</span>
+                  <span className="registro-punti" aria-hidden="true" />
+                  <span className="registro-valore">{r.valore}</span>
+                </Link>
+              </li>
             ))}
-          </div>
+          </ul>
+          <p className="registro-nota">Euro per ettaro di superficie agricola utilizzata. Fonte: CREA, Indagine sul mercato fondiario, rapporto 2024.</p>
         </div>
       </section>
 
-      <section className="sezione" id="guide">
+      <section className="sezione casi-sez" id="guide" aria-labelledby="casi-titolo">
         <div className="w">
-          <div className="testa testa-split">
-            <div>
-              <span className="occhiello">Le guide</span>
-              <h2>Ogni caso, con la sua regola.</h2>
-            </div>
-            <p>Terreno affittato, ereditato, in comproprietà, edificabile; vigneti, oliveti e boschi.</p>
+          <div className="testa">
+            <h2 id="casi-titolo">I casi che complicano una vendita</h2>
+            <p>Terreni ereditati, usucapiti, affittati, con titoli PAC o con una servitù: per ognuno la regola che si applica e cosa chiede il notaio.</p>
           </div>
-          <div className="pratiche-lista">
-            {guide.map((g, i) => (
-              <Link href={g.url} className="pratica-riga rv" key={g.url} style={{ ["--d" as string]: i % 5 }}>
-                <span className="ico"><Icona n="documento" /></span>
-                <span>
-                  <b>{g.breve ?? g.titolo}</b>
-                  <small>{g.titolo.split(":")[0]}</small>
-                </span>
-                <Icona n="freccia" size={16} />
-              </Link>
+          <div className="casi">
+            {CASI.map((c) => (
+              <div className="caso" key={c.titolo}>
+                <h3>{c.titolo}</h3>
+                <ul>
+                  {c.guide
+                    .map(guida)
+                    .filter((g) => !!g)
+                    .map((g) => (
+                      <li key={g!.url}>
+                        <Link href={g!.url}>{g!.titolo.split(/[:?]/)[0]}</Link>
+                      </li>
+                    ))}
+                </ul>
+              </div>
             ))}
           </div>
+          <p className="casi-tutte">
+            <Link href="/guide" className="link-forte">
+              Tutte le guide
+            </Link>
+          </p>
         </div>
       </section>
 
-      <section className="sezione sezione-cielo" id="domande">
+      <section className="sezione domande-sez" id="domande" aria-labelledby="domande-titolo">
         <div className="w faq-griglia">
-          <div className="testa">
-            <span className="occhiello">Domande frequenti</span>
-            <h2>Le domande di chi vende un terreno.</h2>
-          </div>
+          <h2 id="domande-titolo">Le domande di chi vende un terreno</h2>
           <div className="faq-lista">
             {FAQ.map((f) => (
               <details key={f.d}>

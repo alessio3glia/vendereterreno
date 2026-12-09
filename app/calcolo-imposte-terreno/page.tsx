@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import Cornice from '@/components/Cornice'
 import CalcoloImposte from '@/components/CalcoloImposte'
+import TestaSezione from '@/components/TestaSezione'
 import { descrizione, titolo } from '@/lib/seo'
 
 export const metadata: Metadata = {
@@ -21,20 +22,14 @@ export default function Page() {
   return (
     <Cornice>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonld) }} />
-      <div className="testa-pagina">
-        <div className="w">
-          <div className="testa-pagina-pannello">
-            <nav className="percorso" aria-label="Percorso">
-              <Link href="/">Home</Link>
-              <span>/</span>
-              <span>Calcolo delle imposte</span>
-            </nav>
-            <h1>Calcolo delle imposte sull’acquisto di un terreno agricolo</h1>
-            <p className="lead">Inserisci il prezzo e scegli chi compra: vedi subito quanto costano le imposte sull’atto. Serve anche a chi vende, per capire quanto può spendere il compratore.</p>
-          </div>
-        </div>
-      </div>
-      <section className="w elenco-sezione">
+      <TestaSezione
+        percorso="Calcolo delle imposte"
+        titolo="Calcolo delle imposte sull’acquisto di un terreno agricolo"
+        lead="Inserisci il prezzo e scegli chi compra: vedi subito quanto costano le imposte sull’atto. Serve anche a chi vende, per capire quanto può spendere il compratore."
+        foto="orcia"
+        posizione="50% 60%"
+      />
+      <section className="w sezione-pagina">
         <div className="calcolo-griglia">
           <div className="testa">
             <h2>Come funziona</h2>
@@ -49,7 +44,7 @@ export default function Page() {
           </div>
           <CalcoloImposte />
         </div>
-        <div className="faq-lista" style={{ marginTop: 40 }}>
+        <div className="faq-lista calcolo-faq">
           {FAQ.map(([d, r]) => (
             <details key={d}>
               <summary>{d}</summary>

@@ -4,41 +4,41 @@ import { tutti } from '@/lib/contenuti'
 import Icona from './Icona'
 import Modulo from './Modulo'
 import MenuMobile from './MenuMobile'
+import { Crediti } from './Foto'
 
-// La richiesta di preventivo: usata in fondo alle pagine e nella home.
+// La richiesta di valutazione: in fondo alle pagine e nella home.
 export function Richiesta({ titolo }: { titolo?: string }) {
   const o = C.organizzazione
   return (
-    <section className="richiesta" id="preventivo">
-      <div className="w">
-        <div className="pannello-blu">
-          <div>
-            <span className="occhiello">Consulenza gratuita, senza impegno</span>
-            <h2>{titolo ?? 'Fatti seguire da un professionista, evita gli errori'}</h2>
-            <p className="sotto">{C.testoModulo}</p>
-            <ul className="garanzie">
-              <li>
-                <Icona n="pin" /> Un professionista della tua città
-              </li>
-              <li>
-                <Icona n="documento" /> Commercialisti, tecnici abilitati, agenzie per le pratiche
-              </li>
-              <li>
-                <Icona n="scudo" /> Gratis e senza impegno
-              </li>
-            </ul>
-            {o.email && (
-              <div className="contatto-riga">
-                <span className="ico">
-                  <Icona n="messaggio" />
+    <section className="richiesta" id="preventivo" aria-labelledby="richiesta-titolo">
+      <div className="w richiesta-griglia">
+        <div className="richiesta-testo">
+          <h2 id="richiesta-titolo">{titolo ?? 'Chiedi una valutazione del tuo terreno'}</h2>
+          <p className="richiesta-sotto">{C.testoModulo}</p>
+          <ol className="richiesta-passi">
+            {C.home.passi.map((p, i) => (
+              <li key={p.titolo}>
+                <span className="richiesta-n" aria-hidden="true">
+                  {i + 1}
                 </span>
                 <div>
-                  <small>Preferisci scrivere?</small>
-                  <a href={`mailto:${o.email}`}>{o.email}</a>
+                  <b>{p.titolo}</b>
+                  <span>{p.testo}</span>
                 </div>
-              </div>
-            )}
-          </div>
+              </li>
+            ))}
+          </ol>
+          {o.email && (
+            <p className="richiesta-mail">
+              <Icona n="messaggio" size={18} />
+              <span>
+                Preferisci scrivere? <a href={`mailto:${o.email}`}>{o.email}</a>
+              </span>
+            </p>
+          )}
+        </div>
+        <div className="richiesta-foglio">
+          <p className="foglio-testa">Scheda del terreno</p>
           <Modulo />
         </div>
       </div>
@@ -46,45 +46,50 @@ export function Richiesta({ titolo }: { titolo?: string }) {
   )
 }
 
-// Intestazione, piede e (se richiesto) la richiesta di preventivo in fondo alla pagina.
+const VOCI = [
+  { href: '/regioni', nome: 'Prezzi per regione' },
+  { href: `/${C.luoghi.base}`, nome: 'Valori agricoli medi' },
+  { href: '/guide', nome: 'Guide' },
+  { href: '/calcolo-imposte-terreno', nome: 'Calcolo imposte' },
+  { href: '/contatti', nome: 'Contatti' },
+]
+
+// Intestazione, piede e (se richiesto) la richiesta di valutazione in fondo alla pagina.
 export default function Cornice({ html, children, modulo = true, titoloModulo }: { html?: string; children?: React.ReactNode; modulo?: boolean; titoloModulo?: string }) {
   const haLuoghi = tutti('luogo').length > 0
-  const haGuide = tutti('guida').length > 0
   const haArticoli = tutti('articolo').length > 0
   const o = C.organizzazione
+  const voci = VOCI.filter((v) => haLuoghi || v.href !== `/${C.luoghi.base}`)
   return (
     <>
       <a href="#contenuto" className="skip">
         Vai al contenuto
       </a>
       <header className="testata">
-        <div className="w">
+        <div className="w testata-riga">
           <Link href="/" className="marchio" aria-label={`${C.nome}, pagina iniziale`}>
             <span className="marchio-segno">
-              <Icona n="terreno" size={20} />
+              <Icona n="terreno" size={22} />
             </span>
-            {C.nome}
+            <span className="marchio-nome">{C.nome}</span>
           </Link>
           <nav aria-label="Menu principale" className="menu">
-            <Link href="/regioni">Prezzi per regione</Link>
-            <Link href="/guide">Guide</Link>
-            <Link href="/guide/prelazione-agraria">Prelazione</Link>
-            {haLuoghi && <Link href={`/${C.luoghi.base}`}>Valori agricoli medi</Link>}
-            <a href="#preventivo" className="btn btn-pieno btn-piccolo">
-              <span className="solo-largo">Valutazione gratuita</span>
-              <span className="solo-stretto">Valutazione</span>
-            </a>
+            {voci.map((v) => (
+              <Link key={v.href} href={v.href}>
+                {v.nome}
+              </Link>
+            ))}
           </nav>
+          <a href="#preventivo" className="btn btn-pieno btn-piccolo testata-cta">
+            <span className="solo-largo">Valutazione gratuita</span>
+            <span className="solo-stretto">Valutazione</span>
+          </a>
           <MenuMobile
             voci={[
-              { href: '/regioni', nome: 'Prezzi per regione' },
-              { href: '/guide', nome: 'Guide' },
+              ...voci,
               { href: '/guide/come-vendere-un-terreno-agricolo', nome: 'Come vendere un terreno' },
-              { href: '/guide/quanto-vale-un-terreno-agricolo', nome: 'Quanto vale' },
               { href: '/guide/prelazione-agraria', nome: 'Prelazione agraria' },
-              { href: '/guide/tasse-vendita-terreno-agricolo', nome: 'Tasse' },
-              { href: '/calcolo-imposte-terreno', nome: 'Calcolo imposte' },
-              ...(haLuoghi ? [{ href: `/${C.luoghi.base}`, nome: 'Valori agricoli medi' }] : []),
+              { href: '/guide/tasse-vendita-terreno-agricolo', nome: 'Tasse sulla vendita' },
             ]}
           />
         </div>
@@ -97,23 +102,23 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
       <footer className="piede">
         <div className="w">
           <div className="piede-griglia">
-            <div>
+            <div className="piede-chi">
               <Link href="/" className="marchio">
                 <span className="marchio-segno">
-                  <Icona n="terreno" size={20} />
+                  <Icona n="terreno" size={22} />
                 </span>
-                {C.nome}
+                <span className="marchio-nome">{C.nome}</span>
               </Link>
               <p>{C.descrizione}</p>
             </div>
             <div>
-              <h2 className="piede-h">Il sito</h2>
+              <h2 className="piede-h">Vendere</h2>
               <ul>
                 <li>
-                  <Link href="/regioni">Prezzi per regione</Link>
+                  <Link href="/guide/come-vendere-un-terreno-agricolo">Come vendere un terreno</Link>
                 </li>
                 <li>
-                  <Link href="/guide/come-vendere-un-terreno-agricolo">Come vendere un terreno</Link>
+                  <Link href="/guide/quanto-vale-un-terreno-agricolo">Quanto vale un terreno</Link>
                 </li>
                 <li>
                   <Link href="/guide/prelazione-agraria">Prelazione agraria</Link>
@@ -126,21 +131,21 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
                     <Link href={`/${s.slug}`}>{s.nome}</Link>
                   </li>
                 ))}
-                {haLuoghi && (
-                  <li>
-                    <Link href={`/${C.luoghi.base}`}>{C.luoghi.titoloElenco}</Link>
-                  </li>
-                )}
-                {haGuide && (
-                  <li>
-                    <Link href="/guide">Guide</Link>
-                  </li>
-                )}
                 {haArticoli && (
                   <li>
                     <Link href="/blog">Domande frequenti</Link>
                   </li>
                 )}
+              </ul>
+            </div>
+            <div>
+              <h2 className="piede-h">Prezzi e dati</h2>
+              <ul>
+                {voci.slice(0, 4).map((v) => (
+                  <li key={v.href}>
+                    <Link href={v.href}>{v.nome}</Link>
+                  </li>
+                ))}
               </ul>
             </div>
             <div>
@@ -153,7 +158,7 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
                 )}
                 <li>{o.indirizzo}</li>
                 <li>
-                  <Link href="/contatti">Modulo di contatto</Link>
+                  <Link href="/contatti">Scrivici dal modulo</Link>
                 </li>
               </ul>
             </div>
@@ -163,17 +168,17 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
               {o.ragioneSociale}
               {o.piva && <>, P.IVA {o.piva}</>}
             </span>
-            <span>
+            <span className="piede-link">
               <Link href="/privacy">Privacy</Link>
               <a href="/llms.txt">llms.txt</a>
             </span>
           </div>
-          <div className="piede-firma" aria-hidden="true" data-firma={C.nome} />
+          <Crediti />
         </div>
       </footer>
       <div className="barra-mobile">
-        <span>Valutazione gratuita</span>
-        <a href="#preventivo" className="btn btn-bianco">
+        <span>Valutazione gratuita del terreno</span>
+        <a href="#preventivo" className="btn btn-chiaro">
           Richiedi
         </a>
       </div>
