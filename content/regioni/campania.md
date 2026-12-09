@@ -18,13 +18,29 @@ fonti:
   url: https://www.crea.gov.it/web/politiche-e-bioeconomia/-/indagine-mercato-fondiario
 - nome: Agenzia delle Entrate, valori agricoli medi
   url: https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/valori-agricoli-medi
+- nome: 'Agenzia delle Entrate, valori agricoli medi Campania (annualità pubblicate)'
+  url: 'https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/valori-agricoli-medi/valori-agricoli-medi-campania'
 pubblicato: '2026-11-28'
-aggiornato: '2026-11-28'
+aggiornato: '2026-12-09'
 ---
 
 # Vendere un terreno agricolo in Campania
 
 **Secondo il CREA, nel 2024 un ettaro di terreno agricolo in Campania valeva in media 17.300 €, sotto la media italiana di 22.400 €, con prezzi in crescita del 2,9% rispetto al 2023. I valori più alti sono in pianura (49.200 €), i più bassi in montagna interna (8.200 €).**
+
+## Valori agricoli medi Regione Campania 2026: sono stati pubblicati?
+
+No: a dicembre 2026 l’Agenzia delle Entrate non ha pubblicato tabelle dei valori agricoli medi 2026 per nessuna provincia della Campania, e la più recente è quella di Salerno per il 2025. Non esiste una tabella unica regionale: i valori sono fissati ogni anno, entro il 31 gennaio, dalla Commissione provinciale espropri di ciascuna provincia, per regione agraria e per coltura, e pubblicati sul Bollettino ufficiale della Regione Campania.
+
+| Provincia | Ultima annualità sul sito dell’Agenzia delle Entrate |
+|---|---|
+| Salerno | 2025 |
+| Avellino | 2019 |
+| Benevento | 2019 ([tabella](/valori-agricoli-medi/benevento)) |
+| Napoli | 2019 ([tabella](/valori-agricoli-medi/napoli)) |
+| Caserta | 2018 |
+
+I valori agricoli medi nascono per le indennità di esproprio (art. 16 della legge 865/1971), non sono prezzi di mercato: per il mercato il dato più recente è quello del CREA qui sotto.
 
 ## Il valore medio per zona altimetrica
 

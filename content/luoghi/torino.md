@@ -16,13 +16,23 @@ fonti:
   url: https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/valori-agricoli-medi
 - nome: CREA, Indagine sul mercato fondiario in Italia, Rapporto 2024
   url: https://www.crea.gov.it/documents/68457/0/CREA-PB+-+Rapporto+PR+2024.pdf/27ada155-40fc-c33e-316e-8079673c2743?t=1761913560930
+- nome: 'Città metropolitana di Torino, tabelle valori agricoli medi'
+  url: 'http://www.cittametropolitana.torino.it/supporto-agli-enti-locali/commissione-espropri/tabelle-valori-agricoli-medi'
+- nome: 'Regione Piemonte, VAM dei terreni riferiti all’anno 2025 e validi per l’anno 2026'
+  url: 'https://www.regione.piemonte.it/web/amministrazione/autonomie-locali/espropri/valori-agricoli-medi-vam-dei-terreni-riferiti-allanno-2025-validi-per-lanno-2026'
 pubblicato: '2026-11-28'
-aggiornato: '2026-11-28'
+aggiornato: '2026-12-09'
 ---
 
 # Valori agricoli medi in provincia di Torino (2021)
 
 **L’Agenzia delle Entrate pubblica per la provincia di Torino i valori agricoli medi dell’annualità 2021, divisi in 17 regioni agrarie. Il seminativo va da 11.105 € a 35.233 € per ettaro, con una mediana di 19.904 €.**
+
+## Valori agricoli medi provincia di Torino: qual è l’ultima tabella?
+
+I valori agricoli medi della provincia di Torino li approva ogni anno la Commissione provinciale espropri della Città metropolitana di Torino: l’ultima tabella è quella valida per il 2026, riferita ai valori del 2025, resa pubblica sul Bollettino ufficiale della Regione Piemonte (supplemento ordinario n. 4 al BU n. 10 del 12 marzo 2026) e scaricabile dal sito della Città metropolitana. Le tabelle sono divise per regione agraria e per coltura e servono per le indennità di esproprio: non sono prezzi di mercato.
+
+Qui sotto trovi i valori dell’annualità 2021, regione agraria per regione agraria, con il link al dettaglio di colture e comuni.
 
 ## Regione agraria per regione agraria
 

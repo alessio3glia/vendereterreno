@@ -22,20 +22,26 @@ fonti:
   url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art1100
 - nome: D.P.R. 917/1986 (TUIR), art. 67, comma 1, lett. b (plusvalenze immobiliari)
   url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1986-12-22;917~art67
+- nome: 'Agenzia delle Entrate, Dichiarazione di successione, come presentare la dichiarazione'
+  url: 'https://www.agenziaentrate.gov.it/portale/it/schede/dichiarazioni/dichiarazione-di-successione/come-quando-dichsucc'
 slug: vendere-un-terreno-ereditato
 pubblicato: '2026-11-28'
-aggiornato: '2026-11-28'
+aggiornato: '2026-12-09'
 ---
 
 # Vendere un terreno ereditato: successione, accettazione e coeredi
 
 **Un terreno ereditato si vende come gli altri, ma prima la catena dei passaggi deve essere completa: dichiarazione di successione, voltura catastale e trascrizione dell’accettazione dell’eredità (art. 2648 del Codice civile). Se gli eredi sono più di uno, servono le firme di tutti.**
 
-## I documenti in più
+## Documenti per vendita terreno ereditato: quali servono?
 
-- **Dichiarazione di successione** presentata all’Agenzia delle Entrate.
-- **Voltura catastale** a nome degli eredi.
-- **Accettazione dell’eredità trascritta**: senza, il compratore non ha una provenienza sicura.
+Servono i documenti di ogni vendita di terreno (atto di provenienza, visura ed estratto di mappa catastale, certificato di destinazione urbanistica del Comune) più quelli che provano il passaggio agli eredi: la dichiarazione di successione presentata con la ricevuta dell’Agenzia delle Entrate, la voltura catastale a nome degli eredi e l’accettazione dell’eredità trascritta. Senza questi ultimi il notaio non può ricostruire la provenienza e il compratore non ha un titolo sicuro.
+
+- **Dichiarazione di successione**: va presentata entro 12 mesi dal decesso, con la prova del pagamento delle imposte.
+- **Voltura catastale**: è automatica se la successione è presentata online, altrimenti va chiesta entro 30 giorni dalla registrazione.
+- **Accettazione dell’eredità**: espressa o tacita, la trascrive il notaio, spesso nello stesso atto di vendita.
+
+La lista completa, nell’ordine in cui procurarsi i documenti, è nella guida sui [documenti per vendere un terreno ereditato](/guide/documenti-vendita-terreno-ereditato).
 
 ## Se gli eredi sono più di uno
 

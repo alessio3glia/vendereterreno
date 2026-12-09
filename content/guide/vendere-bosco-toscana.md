@@ -19,12 +19,18 @@ fonti:
 - nome: Agenzia delle Entrate, valori agricoli medi
   url: https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/valori-agricoli-medi
 pubblicato: '2026-11-28'
-aggiornato: '2026-11-28'
+aggiornato: '2026-12-09'
 ---
 
 # Vendere un bosco in Toscana
 
 **Per i boschi in Toscana il rapporto 2024 del CREA non riporta quotazioni per zona; ci sono però i valori agricoli medi ufficiali delle province, che trovi qui sotto. La media regionale di tutti i terreni agricoli, secondo il CREA, è 18.400 € per ettaro.**
+
+## Quanto costa un ettaro di bosco?
+
+In Toscana, secondo i valori agricoli medi ufficiali delle province, un ettaro di bosco vale da circa 1.700 € (alcune regioni agrarie della provincia di Firenze) a circa 9.800 € (Massa-Carrara). In cinque province su sette il valore resta tra 1.700 e 4.000 € per ettaro, molto sotto la media regionale di tutti i terreni agricoli, 18.400 € per ettaro secondo il CREA.
+
+Il prezzo reale di un bosco dipende anche dal tipo (ceduo o alto fusto), dall’accesso per i mezzi e dal legname presente; i valori agricoli medi sono un riferimento ufficiale nato per le indennità di esproprio, non un prezzo di mercato. Il dettaglio provincia per provincia è nelle tabelle qui sotto.
 
 ## I valori agricoli medi provincia per provincia
 

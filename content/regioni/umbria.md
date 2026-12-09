@@ -20,13 +20,21 @@ fonti:
   url: https://www.crea.gov.it/web/politiche-e-bioeconomia/-/indagine-mercato-fondiario
 - nome: Agenzia delle Entrate, valori agricoli medi
   url: https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/valori-agricoli-medi
+- nome: 'Agenzia delle Entrate, valori agricoli medi Umbria (annualità pubblicate)'
+  url: 'https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/valori-agricoli-medi/valori-agricoli-medi-umbria'
 pubblicato: '2026-11-28'
-aggiornato: '2026-11-28'
+aggiornato: '2026-12-09'
 ---
 
 # Vendere un terreno agricolo in Umbria
 
 **Secondo il CREA, nel 2024 un ettaro di terreno agricolo in Umbria valeva in media 12.000 €, sotto la media italiana di 22.400 €, con prezzi in crescita del 1,2% rispetto al 2023. I valori più alti sono in collina interna (13.200 €), i più bassi in montagna interna (8.400 €).**
+
+## Valori agricoli medi Umbria 2026: sono stati pubblicati?
+
+Sì, ma solo per la provincia di Terni: l’Agenzia delle Entrate ha pubblicato la tabella 2026 di Terni, mentre per la provincia di Perugia l’annualità più recente è il 2025. In Umbria i valori agricoli medi sono fissati ogni anno, entro il 31 gennaio, dalla Commissione provinciale espropri di ciascuna provincia, per regione agraria e per coltura, e pubblicati sul Bollettino ufficiale della Regione.
+
+Le tabelle in PDF si scaricano dalla pagina dell’Agenzia dedicata all’Umbria; qui trovi quella di [Perugia per il 2019](/valori-agricoli-medi/perugia), regione agraria per regione agraria. Ricorda che i valori agricoli medi nascono per le indennità di esproprio e non sono prezzi di mercato: per il mercato il riferimento è il CREA, con 12.000 € per ettaro di media regionale nel 2024.
 
 ## I valori medi in Umbria
 

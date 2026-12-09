@@ -17,12 +17,18 @@ fonti:
 - nome: CREA, Indagine sul mercato fondiario in Italia, Rapporto 2024
   url: https://www.crea.gov.it/documents/68457/0/CREA-PB+-+Rapporto+PR+2024.pdf/27ada155-40fc-c33e-316e-8079673c2743?t=1761913560930
 pubblicato: '2026-11-28'
-aggiornato: '2026-11-28'
+aggiornato: '2026-12-09'
 ---
 
 # Valori agricoli medi in provincia di Firenze (2022)
 
 **L’Agenzia delle Entrate pubblica per la provincia di Firenze i valori agricoli medi dell’annualità 2022, divisi in 9 regioni agrarie. Il seminativo va da 5.866 € a 23.888 € per ettaro, con una mediana di 15.256 €.**
+
+## Prezzo terreno agricolo al mq: quanto vale in provincia di Firenze?
+
+In provincia di Firenze un terreno agricolo a seminativo vale, secondo i valori agricoli medi 2022, da circa 0,59 a 2,39 € al metro quadrato (5.866–23.888 € per ettaro), con una mediana di circa 1,53 €/mq. Un uliveto va da circa 0,90 a 3,05 €/mq, un vigneto da 0,62 a 8,42 €/mq e un bosco da 0,17 a 0,37 €/mq.
+
+Per passare dall’ettaro al metro quadrato basta dividere per 10.000, perché un ettaro è 10.000 mq. Come riferimento di mercato, il CREA indica per la Toscana una media di 18.400 € per ettaro nel 2024, cioè circa 1,84 €/mq.
 
 ## Regione agraria per regione agraria
 

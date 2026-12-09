@@ -18,13 +18,25 @@ fonti:
   url: https://www.crea.gov.it/web/politiche-e-bioeconomia/-/indagine-mercato-fondiario
 - nome: Agenzia delle Entrate, valori agricoli medi
   url: https://www.agenziaentrate.gov.it/portale/schede/fabbricatiterreni/omi/banche-dati/valori-agricoli-medi
+- nome: 'Regolamento (UE) n. 1308/2013, artt. 61-72 (autorizzazioni per gli impianti viticoli)'
+  url: 'https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32013R1308'
+- nome: 'MASAF, DM 28 novembre 2025 n. 642778, autorizzazioni per nuovi impianti viticoli 2026 (pubblicato dalla Regione Lazio)'
+  url: 'https://www.regione.lazio.it/sites/default/files/documentazione/2026/DM-642778-28-11-2025-Dispos-nazion-rilascio-autoriz-nuovi-impianti-viticoli-anno-2026.pdf'
+- nome: 'Confcooperative, sistema di autorizzazioni di impianto e reimpianto dei vigneti'
+  url: 'https://www.agroalimentarepesca.confcooperative.it/Agroalimentare/Vino/Dettaglio/ArtMID/658/ArticleID/5679/Vitivinicolo-%E2%80%93-Sistema-di-autorizzazioni-di-impianto-e-reimpianto-dei-vigneti-Adeguamento-della-normativa-europea-e-nazionale'
 pubblicato: '2026-11-28'
-aggiornato: '2026-11-28'
+aggiornato: '2026-12-09'
 ---
 
 # Vendere un vigneto in Veneto
 
 **Il CREA ha raccolto per il 2024 10 quotazioni di vigneti in Veneto: le trovi qui sotto, zona per zona. Come riferimento, la media regionale di tutti i terreni agricoli è 54.100 € per ettaro.**
+
+## Quanto costano le quote vigneto?
+
+Le “quote” o diritti di impianto dei vigneti non si comprano più: dal 2016 sono state sostituite dalle autorizzazioni all’impianto del Regolamento UE 1308/2013, che la Regione rilascia gratuitamente e che non si possono vendere separatamente dal terreno. Per i nuovi impianti lo Stato mette a disposizione ogni anno autorizzazioni pari all’1% della superficie vitata nazionale (per il 2026, 6.923,75 ettari), da usare entro tre anni dal rilascio.
+
+Il valore dell’autorizzazione finisce quindi nel prezzo della terra: in Veneto il CREA quota i seminativi trasformabili in vigneto nelle aree vocate del Trevigiano 140.000–160.000 euro per ettaro, mentre in Puglia il valore dell’autorizzazione al reimpianto compreso nel prezzo del fondo è sceso a 2.000–4.000 euro per ettaro. Le autorizzazioni passano ad altri solo in pochi casi previsti dalle norme nazionali, come la successione: vedi [vendere un vigneto](/guide/vendere-un-vigneto) e il [costo di impianto di un vigneto](/guide/costo-impianto-vigneto-per-ettaro).
 
 ## Vigneti: i valori del 2024
 

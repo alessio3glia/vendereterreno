@@ -22,12 +22,18 @@ fonti:
   url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1976-05-10;346
 slug: usucapione-terreno-agricolo
 pubblicato: '2026-11-28'
-aggiornato: '2026-11-28'
+aggiornato: '2026-12-09'
 ---
 
 # Usucapione di un terreno agricolo: 20 anni, 15 anni o 5 anni
 
 **Chi possiede un terreno in modo continuato e pubblico per vent’anni ne diventa proprietario (art. 1158 del Codice civile). Per i fondi rustici della piccola proprietà rurale la legge accorcia i tempi: 15 anni, oppure 5 anni dalla trascrizione se si è acquistato in buona fede da chi non era proprietario con un titolo idoneo (art. 1159-bis).**
+
+## Usucapione terreno agricolo in 5 anni: quando vale?
+
+I 5 anni valgono solo per chi ha comprato in buona fede da chi non era proprietario, con un titolo idoneo (per esempio un atto di compravendita) trascritto nei registri immobiliari: il termine decorre dalla trascrizione (art. 1159-bis del Codice civile). E valgono solo per i fondi rustici con annessi fabbricati situati in Comuni montani o, negli altri Comuni, con un reddito dominicale non superiore al limite della legge 346/1976 (350.000 lire, circa 180,76 €).
+
+Chi coltiva un terreno senza titolo non arriva mai all’usucapione in 5 anni: per la piccola proprietà rurale servono 15 anni di possesso continuato, per tutti gli altri immobili 20. Tutti i requisiti, con la procedura della legge 346/1976, sono nella guida all’[usucapione di un terreno agricolo in 5 anni](/guide/usucapione-terreno-agricolo-5-anni).
 
 ## I tempi
 
