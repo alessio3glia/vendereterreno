@@ -1,6 +1,6 @@
 ---
-titolo: 'Vendere un terreno agricolo in Sicilia: prezzi per ettaro 2024 e come fare'
-descrizione: 'Quanto vale un terreno agricolo in Sicilia: media di 10.300 € per ettaro nel 2024 secondo il CREA, valori per zona altimetrica e per coltura, e i passaggi per vendere.'
+titolo: 'Terreni agricoli in Sicilia: prezzi all’ettaro e come vendere'
+descrizione: 'Media di 10.300 euro a ettaro nel 2024 secondo il CREA, con i valori per zona altimetrica e per coltura, e i passaggi per vendere il tuo terreno.'
 luogo: Sicilia
 breve: in Sicilia
 dati:

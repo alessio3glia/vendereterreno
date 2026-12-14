@@ -1,6 +1,6 @@
 ---
-titolo: 'Campo padovano, vicentino, trevigiano e veronese: quanti metri quadri e quanto vale un campo'
-descrizione: 'Il campo padovano e quello vicentino misurano 3.862,57 metri quadri, il campo trevigiano 5.204,69, il campo di Conegliano 5.441,38, il campo veronese 3.047,95 (Tavole di ragguaglio approvate con R.D. 1877). Con i valori agricoli medi, un campo di seminativo vale da circa 19.300 a 23.600 euro in provincia di Padova e circa 41.600 euro in provincia di Treviso.'
+titolo: 'Campo padovano, vicentino, trevigiano: quanti metri quadri'
+descrizione: 'Campo padovano e vicentino 3.862,57 m², trevigiano 5.204,69 m², di Conegliano 5.441,38 m², veronese 3.047,95 m². E quanto vale oggi un campo agricolo.'
 tema: generale
 breve: Campo veneto
 dati:

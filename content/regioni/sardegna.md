@@ -1,6 +1,6 @@
 ---
-titolo: 'Vendere un terreno agricolo in Sardegna: prezzi per ettaro 2024 e come fare'
-descrizione: 'Quanto vale un terreno agricolo in Sardegna: media di 6.700 € per ettaro nel 2024 secondo il CREA, valori per zona altimetrica e per coltura, e i passaggi per vendere.'
+titolo: 'Terreni agricoli in Sardegna: prezzi all’ettaro e come vendere'
+descrizione: 'Media di 6.700 euro a ettaro nel 2024 secondo il CREA, con i valori per zona altimetrica e per coltura, e i passaggi per vendere il tuo terreno.'
 luogo: Sardegna
 breve: in Sardegna
 dati:

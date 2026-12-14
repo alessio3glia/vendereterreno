@@ -1,6 +1,6 @@
 ---
-titolo: 'Giornata piemontese, pertica, biolca, tomolo, versura: le misure agrarie locali in metri quadri'
-descrizione: 'La giornata piemontese misura 3.810,39 m², la pertica milanese 654,52 m², la biolca ferrarese 6.523,94 m², la versura pugliese 12.263,66 m²; il tomolo cambia da paese a paese, da circa 2.100 a 4.500 m². Valori delle Tavole di ragguaglio ufficiali del 1877 e della Camera di commercio di Mantova, con il metodo per convertire un prezzo “a giornata” o “a tomolo” in euro per ettaro.'
+titolo: 'Giornata piemontese, pertica, biolca, tomolo: quanti metri quadri'
+descrizione: 'Giornata piemontese 3.810 m², pertica milanese 654 m², biolca ferrarese 6.524 m², versura pugliese 12.264 m², tomolo da 2.100 a 4.500 m²: la tabella completa.'
 tema: generale
 breve: Misure locali
 dati:

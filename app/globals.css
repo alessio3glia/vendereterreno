@@ -715,3 +715,7 @@ body { background: #fff; }
   .checklist-vetro, .coltura-tile { transform: none !important; transition: none; }
   .carta-img img, .coltura-tile img { transition: none; }
 }
+
+/* Invito a metà testo nelle guide */
+.corpo .cta-dentro { margin: 30px 0; }
+.corpo .cta-dentro p { margin: 0; }

@@ -1,6 +1,6 @@
 ---
-titolo: 'Vendere un oliveto: valore e regole sugli ulivi'
-descrizione: 'Un oliveto vale in genere tra 10.000 e 30.000 euro per ettaro secondo le quotazioni regionali del CREA, con punte più alte in zone di pregio. Gli ulivi non si possono abbattere liberamente: serve l’autorizzazione prevista dalle norme nazionali e regionali.'
+titolo: 'Vendere un oliveto: quanto vale all’ettaro e regole sugli ulivi'
+descrizione: 'Un oliveto vale in genere 10.000-30.000 euro a ettaro (CREA), di più nelle zone di pregio. Gli ulivi non si abbattono liberamente: autorizzazioni e passaggi.'
 tema: tipi
 breve: Oliveto
 dati:

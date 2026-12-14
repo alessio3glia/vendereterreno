@@ -1,6 +1,6 @@
 ---
-titolo: 'Quanto vale un terreno agricolo: prezzi per ettaro in Italia e come si stima'
-descrizione: 'Secondo il CREA, nel 2024 un ettaro di terreno agricolo valeva in media 22.400 euro in Italia: 47.100 nel Nord-Est, 35.200 nel Nord-Ovest, 15.100 al Centro, 13.300 nel Meridione e 8.600 nelle Isole. Il valore del singolo terreno dipende da coltura, irrigazione, accesso, forma e zona.'
+titolo: 'Quanto vale un terreno agricolo: prezzi all’ettaro per zona'
+descrizione: 'Media italiana 22.400 euro a ettaro (CREA 2024): 47.100 nel Nord-Est, 35.200 nel Nord-Ovest, 15.100 al Centro, 13.300 al Sud, 8.600 nelle Isole.'
 tema: generale
 breve: Quanto vale
 dati:

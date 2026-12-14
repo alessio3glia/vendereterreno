@@ -60,3 +60,5 @@ Per i terreni agricoli non edificabili ricevuti in eredità **non si paga** la p
 ## Prelazione agraria
 
 Vale anche per i terreni ereditati: se c’è un affittuario o un confinante coltivatore, va notificata: [prelazione agraria](/guide/prelazione-agraria).
+
+Se la successione non è ancora chiusa, parti da qui: [terreno agricolo ereditato, cosa fare prima di vendere](https://www.tuttoeredita.com/casi/terreno-agricolo-ereditato).

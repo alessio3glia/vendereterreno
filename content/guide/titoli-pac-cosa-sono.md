@@ -1,6 +1,6 @@
 ---
-titolo: 'Titoli PAC: cosa sono, quanto valgono e chi li riceve (PAC 2023-2027)'
-descrizione: 'I titoli PAC, nel linguaggio ufficiale “diritti all’aiuto”, danno diritto al sostegno di base al reddito: un pagamento annuale per ettaro ammissibile riservato agli agricoltori in attività. Il valore di ogni titolo non può superare 2.000 euro e entro il 2026 deve arrivare almeno all’85% della media nazionale (DM MASAF 23 dicembre 2022). Se non li usi per due anni, tornano alla riserva nazionale.'
+titolo: 'Titoli PAC: cosa sono, quanto valgono e chi li riceve'
+descrizione: 'I titoli PAC (diritti all’aiuto) danno un pagamento annuale per ettaro ammissibile agli agricoltori in attività: come si calcola il valore e chi li riceve.'
 tema: documenti
 breve: Cosa sono i titoli PAC
 dati:
